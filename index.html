@@ -708,14 +708,11 @@ a.more.pg-view { display: inline-flex; align-items: center; text-decoration: non
     </a>
     <nav class="menu" aria-label="Main">
         <a href="#home" class="mlink" data-kh="ទំព័រដើម" data-en="Home">ទំព័រដើម</a>
+        <div class="dd"><a href="#about" class="mlink" data-kh="អំពីយើង" data-en="About us">អំពីយើង</a><div class="dd-menu"><a href="#system" data-kh="ចំណុចពិសេស" data-en="Key features">ចំណុចពិសេស</a><a href="#results" data-kh="លទ្ធផល" data-en="Results">លទ្ធផល</a><a href="#clients" data-kh="អតិថិជន" data-en="Our clients">អតិថិជន</a></div></div>
         <div class="dd"><a href="#services" data-filter="boost" class="mlink" data-kh="សេវាកម្ម" data-en="Our services">សេវាកម្ម</a><div class="dd-menu" id="svc-menu"></div></div>
-        <a href="#adsbox-system" class="mlink" data-kh="ប្រព័ន្ធ ADS BOX" data-en="ADS BOX system">ប្រព័ន្ធ ADS BOX</a>
         <a href="#promos" class="mlink" data-kh="ការផ្តល់ជូនពិសេស" data-en="Offers">ការផ្តល់ជូនពិសេស</a>
         <a href="#knowledge" class="mlink" data-kh="ចំណេះដឹង" data-en="Knowledge">ចំណេះដឹង</a>
         <a href="/graphic-maker/" class="mlink" data-kh="បង្កើតរូបឥតគិតថ្លៃ" data-en="Free graphic maker">បង្កើតរូបឥតគិតថ្លៃ</a>
-        <a href="#system" class="mlink" data-kh="ចំណុចពិសេស" data-en="Key features">ចំណុចពិសេស</a>
-        <a href="#results" class="mlink" data-kh="លទ្ធផល" data-en="Results">លទ្ធផល</a>
-        <a href="#clients" class="mlink" data-kh="អតិថិជន" data-en="Our clients">អតិថិជន</a>
     </nav>
     <div class="hdr-tools">
       <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -1163,8 +1160,14 @@ a.more.pg-view { display: inline-flex; align-items: center; text-decoration: non
     });
     document.getElementById("tabs").innerHTML = html;
     // The services menu in the header and the footer list follow the same tabs
-    var links = serviceTabs().map(function (t) { return '<a href="#services" data-filter="' + esc(t.id) + '">' + esc(t.name) + "</a>"; }).join("");
-    ["svc-menu", "svc-ftr"].forEach(function (id) { var el = document.getElementById(id); if (el) el.innerHTML = links; });
+    var tabs = serviceTabs();
+    var links = tabs.map(function (t) { return '<a href="#services" data-filter="' + esc(t.id) + '">' + esc(t.name) + "</a>"; });
+    var footLinks = links.join("");
+    // The header menu also holds "ADS BOX system", right after the Pages / TikTok accounts for sale
+    var after = Math.max(tabs.map(function (t) { return t.id; }).lastIndexOf("acc-tiktok"), tabs.map(function (t) { return t.id; }).lastIndexOf("acc-facebook"), 0);
+    links.splice(after + 1, 0, '<a href="#adsbox-system">' + (lang === "en" ? "ADS BOX system" : "ប្រព័ន្ធ ADS BOX") + "</a>");
+    var el = document.getElementById("svc-menu"); if (el) el.innerHTML = links.join("");
+    el = document.getElementById("svc-ftr"); if (el) el.innerHTML = footLinks;
   }
   // Show the first SVC_VISIBLE services of a group; the rest open under a "See more" button.
   var SVC_VISIBLE = 4, svcOpen = {};
