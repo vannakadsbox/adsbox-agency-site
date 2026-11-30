@@ -247,17 +247,6 @@ window.ACCOUNTS = {
     "updated": "2026-11-30"
    },
    {
-    "name": "ផ្ទះបាយម៉ាក ទី ទី",
-    "url": "https://www.facebook.com/profile.php?id=61595270993437",
-    "followers": 6093,
-    "picture": "assets/accounts/fb-61595270993437.webp",
-    "cover": "assets/accounts/fb-61595270993437-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-11-30"
-   },
-   {
     "name": "BBDrama",
     "url": "https://www.facebook.com/profile.php?id=61594941422974",
     "followers": 399,
@@ -555,17 +544,6 @@ window.ACCOUNTS = {
     "updated": "2026-11-30"
    },
    {
-    "name": "Yako Beauty Academy",
-    "url": "https://www.facebook.com/profile.php?id=100068970960432",
-    "followers": 5586,
-    "picture": "assets/accounts/fb-100068970960432.webp",
-    "cover": "assets/accounts/fb-100068970960432-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-11-30"
-   },
-   {
     "name": "Content 4U",
     "url": "https://www.facebook.com/profile.php?id=61565351557642",
     "followers": 92,
@@ -817,17 +795,6 @@ window.ACCOUNTS = {
     "sold": false,
     "discount": 0,
     "updated": "2026-11-30"
-   },
-   {
-    "name": "100086760075207",
-    "url": "https://www.facebook.com/profile.php?id=100086760075207",
-    "followers": 0,
-    "picture": "",
-    "cover": "assets/opt/adsbox-cover-188547-1565780390.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": ""
    },
    {
     "name": "Aiសម្រាយរឿង",
