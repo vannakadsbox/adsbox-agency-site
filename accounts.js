@@ -139,7 +139,7 @@ window.ACCOUNTS = {
    {
     "name": "NNDrama",
     "url": "https://www.facebook.com/profile.php?id=61594910973822",
-    "followers": 5521,
+    "followers": 5514,
     "picture": "assets/accounts/fb-61594910973822.webp",
     "cover": "assets/accounts/fb-61594910973822-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -194,7 +194,7 @@ window.ACCOUNTS = {
    {
     "name": "38Drama",
     "url": "https://www.facebook.com/profile.php?id=61595037455702",
-    "followers": 563,
+    "followers": 571,
     "picture": "assets/accounts/fb-61595037455702.webp",
     "cover": "assets/accounts/fb-61595037455702-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -205,7 +205,7 @@ window.ACCOUNTS = {
    {
     "name": "33Drama",
     "url": "https://www.facebook.com/profile.php?id=61594970018581",
-    "followers": 32,
+    "followers": 35,
     "picture": "assets/accounts/fb-61594970018581.webp",
     "cover": "assets/accounts/fb-61594970018581-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -238,7 +238,7 @@ window.ACCOUNTS = {
    {
     "name": "មើលរឿងអេអាយ",
     "url": "https://www.facebook.com/profile.php?id=61593764142607",
-    "followers": 137,
+    "followers": 138,
     "picture": "assets/accounts/fb-61593764142607.webp",
     "cover": "assets/accounts/fb-61593764142607-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -260,7 +260,7 @@ window.ACCOUNTS = {
    {
     "name": "បង្កើរសម្រាប់ផុសរឿងAi",
     "url": "https://www.facebook.com/profile.php?id=61595952541658",
-    "followers": 882,
+    "followers": 959,
     "picture": "assets/accounts/fb-61595952541658.webp",
     "cover": "assets/accounts/fb-61595952541658-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -271,7 +271,7 @@ window.ACCOUNTS = {
    {
     "name": "Ai Storyy",
     "url": "https://www.facebook.com/profile.php?id=61595949782069",
-    "followers": 28,
+    "followers": 29,
     "picture": "assets/accounts/fb-61595949782069.webp",
     "cover": "assets/accounts/fb-61595949782069-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -293,7 +293,7 @@ window.ACCOUNTS = {
    {
     "name": "16Drama",
     "url": "https://www.facebook.com/profile.php?id=61594897690891",
-    "followers": 48,
+    "followers": 49,
     "picture": "assets/accounts/fb-61594897690891.webp",
     "cover": "assets/opt/adsbox-cover-330cfe-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -370,7 +370,7 @@ window.ACCOUNTS = {
    {
     "name": "24MerlTos",
     "url": "https://www.facebook.com/profile.php?id=61594235184973",
-    "followers": 7108,
+    "followers": 7138,
     "picture": "assets/accounts/fb-61594235184973.webp",
     "cover": "assets/opt/adsbox-cover-de2e8b-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -381,7 +381,7 @@ window.ACCOUNTS = {
    {
     "name": "អេអាយដ្រាម៉ា",
     "url": "https://www.facebook.com/profile.php?id=61594225492597",
-    "followers": 40,
+    "followers": 41,
     "picture": "assets/accounts/fb-61594225492597.webp",
     "cover": "assets/opt/adsbox-cover-04ea1c-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -423,9 +423,9 @@ window.ACCOUNTS = {
     "updated": "2026-12-01"
    },
    {
-    "name": "អ្នកផុសរឿងAi",
+    "name": "ចែភា លក់បោះដុំគ្រឿងកុងម៉ា",
     "url": "https://www.facebook.com/profile.php?id=61593831312583",
-    "followers": 9182,
+    "followers": 9173,
     "picture": "assets/accounts/fb-61593831312583.webp",
     "cover": "assets/opt/adsbox-cover-919002-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -447,7 +447,7 @@ window.ACCOUNTS = {
    {
     "name": "Nito H Lim-ហ៊ា នីតូTopFan",
     "url": "https://www.facebook.com/profile.php?id=61592119824989",
-    "followers": 10529,
+    "followers": 10525,
     "picture": "assets/accounts/fb-61592119824989.webp",
     "cover": "assets/opt/adsbox-cover-e5c98d-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -458,7 +458,7 @@ window.ACCOUNTS = {
    {
     "name": "យ៉ន តឹម",
     "url": "https://www.facebook.com/profile.php?id=61581113605863",
-    "followers": 811,
+    "followers": 812,
     "picture": "assets/accounts/fb-61581113605863.webp",
     "cover": "assets/accounts/fb-61581113605863-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -480,7 +480,7 @@ window.ACCOUNTS = {
    {
     "name": "Gen Z",
     "url": "https://www.facebook.com/profile.php?id=61584362071001",
-    "followers": 320,
+    "followers": 321,
     "picture": "assets/accounts/fb-61584362071001.webp",
     "cover": "assets/accounts/fb-61584362071001-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -502,7 +502,7 @@ window.ACCOUNTS = {
    {
     "name": "BK Gaming",
     "url": "https://www.facebook.com/profile.php?id=61567313732962",
-    "followers": 23623,
+    "followers": 23622,
     "picture": "assets/accounts/fb-61567313732962.webp",
     "cover": "assets/accounts/fb-61567313732962-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -524,7 +524,7 @@ window.ACCOUNTS = {
    {
     "name": "Amazing DN29",
     "url": "https://www.facebook.com/profile.php?id=100067999853796",
-    "followers": 12539,
+    "followers": 12553,
     "picture": "assets/accounts/fb-100067999853796.webp",
     "cover": "assets/accounts/fb-100067999853796-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -535,7 +535,7 @@ window.ACCOUNTS = {
    {
     "name": "Merlrg",
     "url": "https://www.facebook.com/profile.php?id=61591792125334",
-    "followers": 433,
+    "followers": 434,
     "picture": "assets/accounts/fb-61591792125334.webp",
     "cover": "assets/accounts/fb-61591792125334-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -557,7 +557,7 @@ window.ACCOUNTS = {
    {
     "name": "MerlTvshow",
     "url": "https://www.facebook.com/profile.php?id=61593242880408",
-    "followers": 8807,
+    "followers": 8845,
     "picture": "assets/accounts/fb-61593242880408.webp",
     "cover": "assets/accounts/fb-61593242880408-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -590,7 +590,7 @@ window.ACCOUNTS = {
    {
     "name": "Merl24",
     "url": "https://www.facebook.com/profile.php?id=61593649553343",
-    "followers": 6951,
+    "followers": 6941,
     "picture": "assets/accounts/fb-61593649553343.webp",
     "cover": "assets/accounts/fb-61593649553343-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -612,7 +612,7 @@ window.ACCOUNTS = {
    {
     "name": "MerlTvrg",
     "url": "https://www.facebook.com/profile.php?id=61593923187874",
-    "followers": 5891,
+    "followers": 5960,
     "picture": "assets/accounts/fb-61593923187874.webp",
     "cover": "assets/accounts/fb-61593923187874-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -623,7 +623,7 @@ window.ACCOUNTS = {
    {
     "name": "Vannak",
     "url": "https://www.facebook.com/profile.php?id=61579234210895",
-    "followers": 7195,
+    "followers": 7185,
     "picture": "assets/accounts/fb-61579234210895.webp",
     "cover": "assets/accounts/fb-61579234210895-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -634,7 +634,7 @@ window.ACCOUNTS = {
    {
     "name": "Ṅëä ẗḧ",
     "url": "https://www.facebook.com/profile.php?id=61572506574492",
-    "followers": 6048,
+    "followers": 6047,
     "picture": "assets/accounts/fb-61572506574492.webp",
     "cover": "assets/accounts/fb-61572506574492-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -645,7 +645,7 @@ window.ACCOUNTS = {
    {
     "name": "Mer24សម្រាយ",
     "url": "https://www.facebook.com/profile.php?id=61594250904325",
-    "followers": 8606,
+    "followers": 8792,
     "picture": "assets/accounts/fb-61594250904325.webp",
     "cover": "assets/accounts/fb-61594250904325-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -656,7 +656,7 @@ window.ACCOUNTS = {
    {
     "name": "Content For You",
     "url": "https://www.facebook.com/profile.php?id=61566430374342",
-    "followers": 12734,
+    "followers": 12838,
     "picture": "assets/accounts/fb-61566430374342.webp",
     "cover": "assets/accounts/fb-61566430374342-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -667,7 +667,7 @@ window.ACCOUNTS = {
    {
     "name": "11Drama",
     "url": "https://www.facebook.com/profile.php?id=61595188437036",
-    "followers": 104,
+    "followers": 106,
     "picture": "assets/accounts/fb-61595188437036.webp",
     "cover": "assets/accounts/fb-61595188437036-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -678,7 +678,7 @@ window.ACCOUNTS = {
    {
     "name": "PU THEN",
     "url": "https://www.facebook.com/profile.php?id=100068819696205",
-    "followers": 7566,
+    "followers": 7565,
     "picture": "assets/accounts/fb-100068819696205.webp",
     "cover": "assets/accounts/fb-100068819696205-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -722,7 +722,7 @@ window.ACCOUNTS = {
    {
     "name": "PostDrame",
     "url": "https://www.facebook.com/profile.php?id=61594845143177",
-    "followers": 5515,
+    "followers": 5505,
     "picture": "assets/accounts/fb-61594845143177.webp",
     "cover": "assets/accounts/fb-61594845143177-cover.webp",
     "type": "ផេកខ្មែរ",
@@ -766,7 +766,7 @@ window.ACCOUNTS = {
    {
     "name": "DMPostDrama | Phnom Penh",
     "url": "https://www.facebook.com/pagenrstore",
-    "followers": 83015,
+    "followers": 83002,
     "picture": "assets/accounts/fb-pagenrstore.webp",
     "cover": "assets/opt/adsbox-cover-870b1e-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -777,7 +777,7 @@ window.ACCOUNTS = {
    {
     "name": "Sdach Drama",
     "url": "https://www.facebook.com/profile.php?id=61593484056003",
-    "followers": 10735,
+    "followers": 10734,
     "picture": "assets/accounts/fb-61593484056003.webp",
     "cover": "assets/opt/adsbox-cover-465d28-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -788,7 +788,7 @@ window.ACCOUNTS = {
    {
     "name": "Aiសម្រាយរឿង",
     "url": "https://www.facebook.com/profile.php?id=61593329975440",
-    "followers": 19289,
+    "followers": 20991,
     "picture": "assets/accounts/fb-61593329975440.webp",
     "cover": "assets/opt/adsbox-cover-df986e-1565780390.webp",
     "type": "ផេកខ្មែរ",
@@ -799,7 +799,7 @@ window.ACCOUNTS = {
    {
     "name": "U Drama",
     "url": "https://www.facebook.com/profile.php?id=61588652091475&sk=reels_tab",
-    "followers": 11295,
+    "followers": 11288,
     "picture": "assets/accounts/fb-61588652091475.webp",
     "cover": "assets/opt/adsbox-cover-7ff99d-1565780390.webp",
     "type": "ផេកខ្មែរ",
