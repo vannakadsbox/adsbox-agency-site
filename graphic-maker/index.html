@@ -2140,7 +2140,7 @@ async function cutout(raw, mode = S.mode) {
 }
 async function processAll(mode) {
   const my = ++job;
-  if (S.raw) { const p = await cutout(S.raw, mode); if (my !== job) return; S.product = p; } if (typeof alignSync === "function") alignSync();
+  if (S.raw) { const p = await cutout(S.raw, mode); if (my !== job) return; if (S.raw) S.product = p; } if (typeof alignSync === "function") alignSync();
   if (S.giftRaw) { const g = await cutout(S.giftRaw, mode); if (my !== job) return; S.gift = g; showGift(); }
   render();
 }
@@ -2187,7 +2187,7 @@ const curBlk = () => (typeof S.esel === "string" && S.esel.startsWith("b:") ? S.
 const blkT = (k) => { S.bgT = S.bgT || {}; return (S.bgT[k] = S.bgT[k] || { x: 0, y: 0, s: 1 }); };
 function syncTs() {
   if (typeof alignSync === "function") alignSync();
-  const bk = curBlk(); { const t = TPLS.find((x) => x.id === S.tpl); $("tsDel").hidden = S.esel == null || !(t && t.g === "bg"); }
+  const bk = curBlk(); { const t = TPLS.find((x) => x.id === S.tpl); $("tsDel").hidden = !(S.sel === "#product" && S.product) && (S.esel == null || !(t && t.g === "bg")); }
   if (bk) { const r = $("ts"), v = Math.round(blkT(bk).s * 100); r.min = 30; r.max = 250; r.value = v; $("tsv").textContent = v + "%"; $("tsize").classList.remove("prod");
     $("tsLabel").textContent = "ទំហំ «" + BLK_NAME[bk] + "»"; $("tsDone").hidden = false; $("tsize").classList.add("on"); return; }
   const se = S.els && S.esel != null ? S.els[S.esel] : null;
@@ -2201,7 +2201,7 @@ function syncTs() {
 const setTs = (v) => { const bk = curBlk(); if (bk) { blkT(bk).s = v / 100; syncTs(); render(); return; } const se = S.els && S.esel != null ? S.els[S.esel] : null; if (se) { se.w = v / 100; syncTs(); render(); return; } if (S.sel === "#product") { S.scale = v / 100; $("scale").value = v; } else if (S.sel) S.es[S.sel] = v / 100; else S.ts = v / 100; syncTs(); render(); };
 $("ts").addEventListener("input", (e) => setTs(+e.target.value));
 $("tsReset").addEventListener("click", () => { const bk = curBlk(); if (bk) { S.bgT[bk] = { x: 0, y: 0, s: 1 }; syncTs(); render(); return; } setTs(100); });
-$("tsDel").addEventListener("click", () => { if (window.elDel) window.elDel(); });
+$("tsDel").addEventListener("click", () => { if (S.sel === "#product") { S.raw = null; S.product = null; S.dx = 0; S.dy = 0; S.scale = 1; $("scale").value = 100; S.sel = null; syncTs(); render(); return; } if (window.elDel) window.elDel(); });
 $("tsDone").addEventListener("click", () => { S.sel = null; S.esel = null; if (window.elSync) window.elSync(); syncTs(); render(); });
 $("color").addEventListener("input", (e) => { S.color = e.target.value; render(); });
 $("colorReset").addEventListener("click", () => { S.color = null; render(); });
