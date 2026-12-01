@@ -549,9 +549,9 @@ footer.fine a{color:var(--muted)}
       <input type="file" id="file" accept="image/*" hidden>
       <div class="row" style="margin-top:14px;justify-content:space-between">
       <div class="seg" id="mode" role="group" aria-label="របៀបលុបផ្ទៃខាងក្រោយ">
-      <button type="button" data-m="ai" aria-pressed="true">✨ AI លុបផ្ទៃ</button>
+      <button type="button" data-m="ai" aria-pressed="false">✨ AI លុបផ្ទៃ</button>
       <button type="button" data-m="fast" aria-pressed="false">ផ្ទៃពណ៌តែមួយ</button>
-      <button type="button" data-m="none" aria-pressed="false">មិនលុប</button>
+      <button type="button" data-m="none" aria-pressed="true">មិនលុប</button>
       </div>
       <button class="btn" type="button" id="sample">ប្រើរូបគំរូ</button>
       </div>
@@ -664,7 +664,7 @@ const F_DISP = '"Koulen","Be Vietnam Pro","MiSans Khmer","Kantumruy Pro",sans-se
 const F_LUX = '"Playfair Display","MiSans Khmer","Kantumruy Pro",serif';
 
 // ---------------- state ----------------
-const S = { tpl: "fteal", W: 1080, H: 1080, transparent: false, fonly: false, credit: true, mode: "ai", color: null,
+const S = { tpl: "fteal", W: 1080, H: 1080, transparent: false, fonly: false, credit: true, mode: "none", color: null,
   bgImg: null, raw: null, product: null, giftRaw: null, gift: null, scale: 1, ts: 1, es: {}, sel: null, dx: 0, dy: 0, box: null };
 let REC = false;
 // Click-to-resize: every text element records where it was drawn (preview only); each one has its own size.
