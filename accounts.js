@@ -698,28 +698,6 @@ window.ACCOUNTS = {
     "updated": "2026-12-07"
    },
    {
-    "name": "DMPostDrama | Phnom Penh",
-    "url": "https://www.facebook.com/pagenrstore",
-    "followers": 82606,
-    "picture": "assets/accounts/fb-pagenrstore.webp",
-    "cover": "assets/opt/adsbox-cover-870b1e-1565780390.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-07"
-   },
-   {
-    "name": "Sdach Drama",
-    "url": "https://www.facebook.com/profile.php?id=61593484056003",
-    "followers": 10729,
-    "picture": "assets/accounts/fb-61593484056003.webp",
-    "cover": "assets/opt/adsbox-cover-465d28-1565780390.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-07"
-   },
-   {
     "name": "U Drama",
     "url": "https://www.facebook.com/profile.php?id=61588652091475&sk=reels_tab",
     "followers": 11217,
