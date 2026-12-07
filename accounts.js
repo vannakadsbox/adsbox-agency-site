@@ -401,17 +401,6 @@ window.ACCOUNTS = {
     "updated": "2026-12-07"
    },
    {
-    "name": "Purr Daddy",
-    "url": "https://www.facebook.com/profile.php?id=61593525958630",
-    "followers": 5977,
-    "picture": "assets/accounts/fb-61593525958630.webp",
-    "cover": "assets/opt/adsbox-cover-d04980-1565780390.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-07"
-   },
-   {
     "name": "Nito H Lim-ហ៊ា នីតូTopFan",
     "url": "https://www.facebook.com/profile.php?id=61592119824989",
     "followers": 10476,
@@ -725,17 +714,6 @@ window.ACCOUNTS = {
     "followers": 10729,
     "picture": "assets/accounts/fb-61593484056003.webp",
     "cover": "assets/opt/adsbox-cover-465d28-1565780390.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-07"
-   },
-   {
-    "name": "F1 Cambodia Fan",
-    "url": "https://www.facebook.com/profile.php?id=61593329975440",
-    "followers": 21978,
-    "picture": "assets/accounts/fb-61593329975440.webp",
-    "cover": "assets/opt/adsbox-cover-df986e-1565780390.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
