@@ -610,17 +610,6 @@ window.ACCOUNTS = {
     "updated": "2026-12-07"
    },
    {
-    "name": "PU THEN",
-    "url": "https://www.facebook.com/profile.php?id=100068819696205",
-    "followers": 7561,
-    "picture": "assets/accounts/fb-100068819696205.webp",
-    "cover": "assets/accounts/fb-100068819696205-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-07"
-   },
-   {
     "name": "Chinese Everyday",
     "url": "https://www.facebook.com/profile.php?id=61572660609676",
     "followers": 3478,
