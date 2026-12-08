@@ -5574,6 +5574,96 @@
       "created_at": "2026-11-23T07:30:57+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "dec2026-v01-ai-boost-2027",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-08T23:48:27+07:00",
+      "rendered_at": "2026-12-08T23:48:27+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/48110325165",
+      "duration": 36.8,
+      "size_mb": 8.8,
+      "render_seconds": null,
+      "voice": "Kiri TTS · Bora",
+      "music": "chill",
+      "style": "motion_graphics",
+      "visuals": "motion graphics + Vannak AI face (Higgsfield)",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": null,
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 347,
+        "chat": "configured",
+        "at": "2026-12-08T23:48:27+07:00",
+        "file_id": "BAACAgUAAxkDAAIBW2sYNNQN0SL9WhpIeYL1Cy4l--pcAAKVIwACpQXAVA6UT4aAiuucPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 347,
+            "file_name": "dec2026-v01-ai-boost-2027.mp4",
+            "file_size": 8808014,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBW2sYNNQN0SL9WhpIeYL1Cy4l--pcAAKVIwACpQXAVA6UT4aAiuucPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 348
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 349,
+            "file_name": "dec2026-v01-ai-boost-2027-thumbnail.jpg",
+            "file_size": 306430
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 8808014,
+          "thumbnail": 306430
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 851355324,
+            "name": "dec2026-v01-ai-boost-2027-thumb.jpg",
+            "size": 306430,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v01-ai-boost-2027-thumb.jpg"
+          },
+          {
+            "id": 851355322,
+            "name": "dec2026-v01-ai-boost-2027.mp4",
+            "size": 8808014,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v01-ai-boost-2027.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 36.8,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-15.0 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "dec2026-v01-ai-boost-2027",
+      "video_id": 851355322,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v01-ai-boost-2027.mp4",
+      "created_at": "2026-12-08T23:48:27+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
