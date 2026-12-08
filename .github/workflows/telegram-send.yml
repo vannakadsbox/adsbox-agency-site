@@ -1,0 +1,60 @@
+# Sends finished ADS BOX videos to Vannak on Telegram.
+# Runs when a delivery manifest is pushed to outbox/<date>/ on this video-outbox branch (separate from main and the site).
+# Uses the existing site secrets TELEGRAM_BOT_TOKEN and TELEGRAM_VIDEO_CHAT_ID (or TELEGRAM_CHAT_ID).
+# Without TELEGRAM_CHAT_ID it uses the newest private chat that sent the bot a message (send /start first).
+name: Telegram send
+on:
+  push:
+    branches: [video-outbox]
+    paths: ['outbox/**/manifest.json']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-send
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+
+      - name: Send new deliveries
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ -z "${TOKEN}" ]; then echo "::error::TELEGRAM_BOT_TOKEN secret is missing"; exit 1; fi
+          API="https://api.telegram.org/bot${TOKEN}"
+          if [ -z "${CHAT}" ]; then
+            CHAT=$(curl -s "$API/getUpdates" | jq -r '[.result[] | (.message // .edited_message) | select(.chat.type=="private") | .chat.id] | last // empty')
+            if [ -z "${CHAT}" ]; then echo "::error::No chat found. Open the bot in Telegram and send /start, then push again."; exit 1; fi
+          fi
+          if git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            FILES=$(git diff --name-only "${BEFORE}" HEAD -- 'outbox/**/manifest.json')
+          else
+            FILES=$(git diff --name-only HEAD~1 HEAD -- 'outbox/**/manifest.json' || true)
+          fi
+          for M in $FILES; do
+            [ -f "$M" ] || continue
+            D=$(dirname "$M")
+            TEXT=$(jq -r '.text // ""' "$M")
+            VIDEO=$(jq -r '.video // empty' "$M")
+            THUMB=$(jq -r '.thumbnail // empty' "$M")
+            if [ -n "$VIDEO" ] && [ -f "$D/$VIDEO" ]; then
+              curl -sf -F chat_id="$CHAT" -F supports_streaming=true -F video=@"$D/$VIDEO" -F caption="$(jq -r '.video_caption // ""' "$M")" "$API/sendVideo" > /dev/null
+            fi
+            if [ -n "$THUMB" ] && [ -f "$D/$THUMB" ]; then
+              curl -sf -F chat_id="$CHAT" -F document=@"$D/$THUMB" -F caption="Thumbnail" "$API/sendDocument" > /dev/null
+            fi
+            if [ -n "$TEXT" ]; then
+              curl -sf --data-urlencode chat_id="$CHAT" --data-urlencode text="$TEXT" "$API/sendMessage" > /dev/null
+            fi
+            echo "Sent $M" >> "$GITHUB_STEP_SUMMARY"
+          done
