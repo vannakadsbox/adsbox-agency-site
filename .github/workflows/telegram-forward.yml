@@ -11,7 +11,7 @@ on:
         description: "Video slug (videos/scripts/<slug>.json and <slug>.mp4 in the video-archive release)"
         required: true
 permissions:
-  contents: read
+  contents: write   # the video-archive release is a draft; reading drafts needs write
 jobs:
   forward:
     runs-on: ubuntu-latest
