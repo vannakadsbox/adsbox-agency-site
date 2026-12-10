@@ -5861,7 +5861,16 @@
       "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v03-hean-bangheanh-mukh.mp4",
       "created_at": "2026-12-10T11:03:26+07:00",
       "telegram_status": "delivered",
-      "production_status": "complete"
+      "production_status": "complete",
+      "facebook": {
+        "video_id": "1494690815393640",
+        "url": "https://www.facebook.com/reel/1494690815393640",
+        "state": "published",
+        "at": "2026-12-10T11:06:56+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "cover": "set"
+      }
     }
   ]
 }
