@@ -1,0 +1,40 @@
+name: Forward video to extra Telegram chat
+# Sends a copy of a content-studio video (the MP4, the thumbnail file and the Facebook caption as plain text,
+# no Publish button) to one more Telegram chat, e.g. a teammate. Started by content-studio/send_to_page.py
+# after "Send a pre-rendered video" succeeds; does nothing until the secret below is set.
+# Secrets: TELEGRAM_FORWARD_CHAT_ID (numeric chat id; the person must have pressed Start on the bot first),
+#          TELEGRAM_FORWARD_BOT_TOKEN (optional: another bot; otherwise TELEGRAM_BOT_TOKEN is used).
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Video slug (videos/scripts/<slug>.json and <slug>.mp4 in the video-archive release)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  forward:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.TELEGRAM_FORWARD_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+      CHAT: ${{ secrets.TELEGRAM_FORWARD_CHAT_ID }}
+      SLUG: ${{ github.event.inputs.slug }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Skip until the extra chat is set
+        id: on
+        run: '[ -n "$CHAT" ] && [ -n "$TOKEN" ] && echo "go=1" >> "$GITHUB_OUTPUT" || echo "::notice::TELEGRAM_FORWARD_CHAT_ID not set; nothing sent"'
+      - uses: actions/checkout@v4
+        if: steps.on.outputs.go == '1'
+      - name: Send video, caption and thumbnail
+        if: steps.on.outputs.go == '1'
+        run: |
+          set -e
+          [[ "$SLUG" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || { echo "bad slug"; exit 1; }
+          gh release download video-archive -p "$SLUG.mp4" -p "$SLUG-thumb.jpg" -D /tmp/v --clobber
+          python3 -c "import json,os;s=json.load(open('videos/scripts/'+os.environ['SLUG']+'.json'));open('/tmp/cap.txt','w').write((s.get('facebook_caption') or s.get('description') or '')[:4096])"
+          api="https://api.telegram.org/bot$TOKEN"
+          ok() { python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('ok'),d.get('description',''));sys.exit(0 if d.get('ok') else 1)"; }
+          curl -sS --max-time 300 --form-string "chat_id=$CHAT" --form-string supports_streaming=true -F "video=@/tmp/v/$SLUG.mp4;filename=$SLUG.mp4" "$api/sendVideo" | ok
+          curl -sS --max-time 60 --form-string "chat_id=$CHAT" --form-string "text=$(cat /tmp/cap.txt)" --form-string disable_web_page_preview=true "$api/sendMessage" | ok
+          curl -sS --max-time 120 --form-string "chat_id=$CHAT" --form-string disable_content_type_detection=true -F "document=@/tmp/v/$SLUG-thumb.jpg;filename=$SLUG-thumbnail.jpg" "$api/sendDocument" | ok
