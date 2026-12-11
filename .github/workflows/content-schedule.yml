@@ -1,0 +1,98 @@
+name: Content schedule (daily auto post)
+# Vannak's 31-day content-studio schedule (12 Dec 2026 → 11 Jan 2027), one Reel a day.
+#   06:50 Phnom Penh: copy today's video to Telegram (Vannak + the extra chat), as a heads-up. No Publish button.
+#   10:50 Phnom Penh: wait until 11:00, then publish today's video to the Facebook Page (skipped if already published).
+# Videos, thumbnails and schedule.json live on the `video-queue` branch (queue/<slug>.mp4, queue/<slug>-thumb.jpg);
+# captions are videos/scripts/<slug>.json on main. The website and the other video workflows are not touched.
+on:
+  schedule:
+    - cron: "50 23 * * *"   # 06:50 Asia/Phnom_Penh
+    - cron: "50 3 * * *"    # 10:50 Asia/Phnom_Penh
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "telegram = send today's copy · post = publish today's video now · status = show the schedule"
+        type: choice
+        options: [status, telegram, post]
+        default: status
+      date:
+        description: "YYYY-MM-DD (Phnom Penh). Empty = today"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: content-schedule
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TELEGRAM_VIDEO_CHAT_ID: ${{ secrets.TELEGRAM_VIDEO_CHAT_ID }}
+      OWNER_CHAT: ${{ secrets.TELEGRAM_VIDEO_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+      FWD_CHAT: ${{ secrets.TELEGRAM_FORWARD_CHAT_ID }}
+      FWD_TOKEN: ${{ secrets.TELEGRAM_FORWARD_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: video-queue
+          path: q
+      - name: Pick today's video
+        id: pick
+        run: |
+          D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Phnom_Penh date +%F)
+          STEP="${{ github.event.inputs.step }}"
+          if [ -z "$STEP" ]; then [ "${{ github.event.schedule }}" = "50 23 * * *" ] && STEP=telegram || STEP=post; fi
+          SLUG=$(python3 -c "import json,sys;print(json.load(open('q/schedule.json')).get(sys.argv[1],''))" "$D")
+          echo "date=$D step=$STEP slug=$SLUG"
+          echo "date=$D" >> "$GITHUB_OUTPUT"; echo "step=$STEP" >> "$GITHUB_OUTPUT"; echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          if [ "$STEP" = status ]; then python3 -c "import json;[print(k,v) for k,v in sorted(json.load(open('q/schedule.json')).items())]"; fi
+          if [ -n "$SLUG" ] && [ ! -f "videos/scripts/$SLUG.json" ] && [ -f "q/scripts/$SLUG.json" ]; then cp "q/scripts/$SLUG.json" videos/scripts/; fi
+      - name: Make sure the video is in the archive
+        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step != 'status'
+        env: { SLUG: "${{ steps.pick.outputs.slug }}" }
+        run: |
+          have=$(gh release view video-archive --json assets --jq '.assets[].name' | grep -cx -e "$SLUG.mp4" -e "$SLUG-thumb.jpg" || true)
+          if [ "$have" != 2 ]; then
+            [ -f "q/queue/$SLUG.mp4" ] || { echo "::error::q/queue/$SLUG.mp4 missing"; exit 1; }
+            gh release upload video-archive "q/queue/$SLUG.mp4" "q/queue/$SLUG-thumb.jpg" --clobber
+          fi
+      - name: Telegram copy (Vannak + extra chat)
+        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step == 'telegram'
+        env: { SLUG: "${{ steps.pick.outputs.slug }}" }
+        run: |
+          set -e
+          gh release download video-archive -p "$SLUG.mp4" -p "$SLUG-thumb.jpg" -D /tmp/v --clobber
+          python3 -c "import json,os;s=json.load(open('videos/scripts/'+os.environ['SLUG']+'.json'));open('/tmp/cap.txt','w').write((s.get('facebook_caption') or '')[:3800])"
+          ok() { python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('ok'),d.get('description',''));sys.exit(0 if d.get('ok') else 1)"; }
+          send() { # token chat
+            api="https://api.telegram.org/bot$1"
+            curl -sS --max-time 300 --form-string "chat_id=$2" --form-string supports_streaming=true -F "video=@/tmp/v/$SLUG.mp4;filename=$SLUG.mp4" "$api/sendVideo" | ok
+            curl -sS --max-time 60 --form-string "chat_id=$2" --form-string "text=📅 ផុសស្វ័យប្រវត្តិម៉ោង ១១:០០ ថ្ងៃនេះ
+
+          $(cat /tmp/cap.txt)" --form-string disable_web_page_preview=true "$api/sendMessage" | ok
+            curl -sS --max-time 120 --form-string "chat_id=$2" --form-string disable_content_type_detection=true -F "document=@/tmp/v/$SLUG-thumb.jpg;filename=$SLUG-thumbnail.jpg" "$api/sendDocument" | ok
+          }
+          [ -n "$OWNER_CHAT" ] && send "$TELEGRAM_BOT_TOKEN" "$OWNER_CHAT"
+          [ -n "$FWD_CHAT" ] && send "$FWD_TOKEN" "$FWD_CHAT" || true
+      - name: Publish to the Facebook Page at 11:00
+        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step == 'post'
+        env: { SLUG: "${{ steps.pick.outputs.slug }}" }
+        run: |
+          set -e
+          done=$(python3 -c "import json,os;d=json.load(open('videos/log.json'));r=[v for v in d.get('videos',[]) if v.get('slug')==os.environ['SLUG']];print(((r[0].get('facebook') or {}).get('state')) if r else '')")
+          if [ "$done" = published ]; then echo "::notice::$SLUG already on the Page"; exit 0; fi
+          if [ "${{ github.event_name }}" = schedule ]; then
+            now=$(date -u +%s); target=$(date -u -d "$(date -u +%F) 04:00:00" +%s)
+            [ $target -gt $now ] && [ $((target-now)) -lt 1800 ] && sleep $((target-now))
+          fi
+          gh release download video-archive -p "$SLUG.mp4" -O /tmp/v.mp4 --clobber
+          git config user.name "ADS BOX video bot"; git config user.email "noreply@anthropic.com"
+          [ -f "videos/scripts/$SLUG.json" ] && git add "videos/scripts/$SLUG.json" && git commit -q -m "Script $SLUG [skip ci]" && git push -q || true
+          python3 tools/reel/facebook.py publish "$SLUG" /tmp/v.mp4
