@@ -6060,6 +6060,96 @@
         "status": "ready",
         "cover": "set"
       }
+    },
+    {
+      "slug": "dec2026-v05-cost-per-order",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-11T23:19:07+07:00",
+      "rendered_at": "2026-12-11T23:19:07+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/48823432598",
+      "duration": 44.37,
+      "size_mb": 3.2,
+      "render_seconds": null,
+      "voice": "Kiri TTS · Bora",
+      "music": "chill",
+      "style": "motion_graphics",
+      "visuals": "motion graphics + Vannak AI face (Higgsfield)",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": null,
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 375,
+        "chat": "configured",
+        "at": "2026-12-11T23:19:07+07:00",
+        "file_id": "BAACAgUAAxkDAAIBd2scInY55E02kH9BsG5_XlgHP_aeAALMIAAC2cLhVJdsjtEhPkXaPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 375,
+            "file_name": "dec2026-v05-cost-per-order.mp4",
+            "file_size": 3216239,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBd2scInY55E02kH9BsG5_XlgHP_aeAALMIAAC2cLhVJdsjtEhPkXaPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 376
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 377,
+            "file_name": "dec2026-v05-cost-per-order-thumbnail.jpg",
+            "file_size": 310302
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3216239,
+          "thumbnail": 310302
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 866175990,
+            "name": "dec2026-v05-cost-per-order-thumb.jpg",
+            "size": 310302,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v05-cost-per-order-thumb.jpg"
+          },
+          {
+            "id": 866175991,
+            "name": "dec2026-v05-cost-per-order.mp4",
+            "size": 3216239,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v05-cost-per-order.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 44.37,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.4 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "dec2026-v05-cost-per-order",
+      "video_id": 866175991,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/dec2026-v05-cost-per-order.mp4",
+      "created_at": "2026-12-11T23:19:07+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
