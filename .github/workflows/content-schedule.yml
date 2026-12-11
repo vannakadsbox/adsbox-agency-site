@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "telegram = send today's copy · post = publish today's video now · status = show the schedule"
+        description: "upload = only put the video in the archive · telegram = send the copy · post = publish now · status = show the schedule"
         type: choice
-        options: [status, telegram, post]
+        options: [status, upload, telegram, post]
         default: status
       date:
         description: "YYYY-MM-DD (Phnom Penh). Empty = today"
