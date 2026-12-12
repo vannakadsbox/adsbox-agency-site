@@ -5,6 +5,50 @@ window.ACCOUNTS = {
   "price_per_1k": 0.0,
   "items": [
    {
+    "name": "RS1",
+    "url": "https://www.facebook.com/rs1.443184",
+    "followers": 2906,
+    "picture": "assets/accounts/fb-rs1.443184.webp",
+    "cover": "assets/accounts/fb-rs1.443184-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "SRdrama",
+    "url": "https://www.facebook.com/profile.php?id=61596797206463",
+    "followers": 27,
+    "picture": "assets/accounts/fb-61596797206463.webp",
+    "cover": "assets/accounts/fb-61596797206463-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "RX AIDrama2",
+    "url": "https://www.facebook.com/profile.php?id=61596721607174",
+    "followers": 40,
+    "picture": "assets/accounts/fb-61596721607174.webp",
+    "cover": "assets/accounts/fb-61596721607174-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "RSR",
+    "url": "https://www.facebook.com/rsr.769221",
+    "followers": 2429,
+    "picture": "assets/accounts/fb-rsr.769221.webp",
+    "cover": "assets/accounts/fb-rsr.769221-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
     "name": "ផ្លូវ បំបែក",
     "url": "https://www.facebook.com/profile.php?id=61591179766159",
     "followers": 30,
