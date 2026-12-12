@@ -6,8 +6,10 @@ name: Content schedule (daily auto post)
 # captions are videos/scripts/<slug>.json on main. The website and the other video workflows are not touched.
 on:
   schedule:
-    - cron: "50 23 * * *"   # 06:50 Asia/Phnom_Penh
-    - cron: "50 3 * * *"    # 10:50 Asia/Phnom_Penh
+    - cron: "50 23 * * *"   # 06:50 Asia/Phnom_Penh  (Telegram copy)
+    - cron: "40 0 * * *"    # 07:40 backup (skipped if the copy was already sent)
+    - cron: "50 3 * * *"    # 10:50 (Facebook post at 11:00)
+    - cron: "25 4 * * *"    # 11:25 backup (skipped if already published)
   workflow_dispatch:
     inputs:
       step:
@@ -48,7 +50,7 @@ jobs:
         run: |
           D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Phnom_Penh date +%F)
           STEP="${{ github.event.inputs.step }}"
-          if [ -z "$STEP" ]; then [ "${{ github.event.schedule }}" = "50 23 * * *" ] && STEP=telegram || STEP=post; fi
+          if [ -z "$STEP" ]; then case "${{ github.event.schedule }}" in "50 23 * * *"|"40 0 * * *") STEP=telegram;; *) STEP=post;; esac; fi
           SLUG=$(python3 -c "import json,sys;print(json.load(open('q/schedule.json')).get(sys.argv[1],''))" "$D")
           echo "date=$D step=$STEP slug=$SLUG"
           echo "date=$D" >> "$GITHUB_OUTPUT"; echo "step=$STEP" >> "$GITHUB_OUTPUT"; echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
@@ -68,6 +70,8 @@ jobs:
         env: { SLUG: "${{ steps.pick.outputs.slug }}" }
         run: |
           set -e
+          D="${{ steps.pick.outputs.date }}"
+          if [ -f "q/sent/$D" ] && [ "${{ github.event_name }}" = schedule ]; then echo "::notice::copy for $D already sent"; exit 0; fi
           gh release download video-archive -p "$SLUG.mp4" -p "$SLUG-thumb.jpg" -D /tmp/v --clobber
           python3 -c "import json,os;s=json.load(open('videos/scripts/'+os.environ['SLUG']+'.json'));open('/tmp/cap.txt','w').write((s.get('facebook_caption') or '')[:3800])"
           ok() { python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('ok'),d.get('description',''));sys.exit(0 if d.get('ok') else 1)"; }
@@ -81,6 +85,8 @@ jobs:
           }
           [ -n "$OWNER_CHAT" ] && send "$TELEGRAM_BOT_TOKEN" "$OWNER_CHAT"
           [ -n "$FWD_CHAT" ] && send "$FWD_TOKEN" "$FWD_CHAT" || true
+          cd q && mkdir -p sent && date -u +%FT%TZ > "sent/$D" && git config user.name "ADS BOX video bot" && git config user.email "noreply@anthropic.com" \
+            && git add "sent/$D" && git commit -q -m "Telegram copy sent for $D [skip ci]" && (git push -q || (git pull -q --rebase && git push -q))
       - name: Publish to the Facebook Page at 11:00
         if: steps.pick.outputs.slug != '' && steps.pick.outputs.step == 'post'
         env: { SLUG: "${{ steps.pick.outputs.slug }}" }
