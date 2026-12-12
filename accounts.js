@@ -5,6 +5,39 @@ window.ACCOUNTS = {
   "price_per_1k": 0.0,
   "items": [
    {
+    "name": "ទូរទស្សAiសម្រាយរឿង",
+    "url": "https://www.facebook.com/profile.php?id=61593744698550",
+    "followers": 1279,
+    "picture": "assets/accounts/fb-61593744698550.webp",
+    "cover": "assets/accounts/fb-61593744698550-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Daypost",
+    "url": "https://www.facebook.com/profile.php?id=61593500278343",
+    "followers": 578,
+    "picture": "assets/accounts/fb-61593500278343.webp",
+    "cover": "assets/accounts/fb-61593500278343-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Gym Girls",
+    "url": "https://www.facebook.com/profile.php?id=61579927271127",
+    "followers": 269,
+    "picture": "assets/accounts/fb-61579927271127.webp",
+    "cover": "assets/accounts/fb-61579927271127-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
     "name": "ស្នេហ៍ ឬស្យា",
     "url": "https://www.facebook.com/profile.php?id=100089492305381",
     "followers": 251,
