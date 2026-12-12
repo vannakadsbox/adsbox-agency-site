@@ -5,6 +5,83 @@ window.ACCOUNTS = {
   "price_per_1k": 0.0,
   "items": [
    {
+    "name": "ស្នេហ៍ ឬស្យា",
+    "url": "https://www.facebook.com/profile.php?id=100089492305381",
+    "followers": 251,
+    "picture": "assets/accounts/fb-100089492305381.webp",
+    "cover": "assets/accounts/fb-100089492305381-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "NG Collection",
+    "url": "https://www.facebook.com/profile.php?id=61554336880746",
+    "followers": 565,
+    "picture": "assets/accounts/fb-61554336880746.webp",
+    "cover": "assets/accounts/fb-61554336880746-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Merl24",
+    "url": "https://www.facebook.com/profile.php?id=61591863342412",
+    "followers": 343,
+    "picture": "assets/accounts/fb-61591863342412.webp",
+    "cover": "assets/accounts/fb-61591863342412-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "VK Drama",
+    "url": "https://www.facebook.com/profile.php?id=61590545831288",
+    "followers": 361,
+    "picture": "assets/accounts/fb-61590545831288.webp",
+    "cover": "assets/accounts/fb-61590545831288-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "សម្រាយកុនAi",
+    "url": "https://www.facebook.com/profile.php?id=61594111026164",
+    "followers": 1592,
+    "picture": "assets/accounts/fb-61594111026164.webp",
+    "cover": "assets/accounts/fb-61594111026164-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "TV4U",
+    "url": "https://www.facebook.com/profile.php?id=61593733833462",
+    "followers": 179,
+    "picture": "assets/accounts/fb-61593733833462.webp",
+    "cover": "assets/accounts/fb-61593733833462-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "HeDrama",
+    "url": "https://www.facebook.com/profile.php?id=61593997680507",
+    "followers": 66,
+    "picture": "assets/accounts/fb-61593997680507.webp",
+    "cover": "assets/accounts/fb-61593997680507-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
     "name": "TVAi",
     "url": "https://www.facebook.com/profile.php?id=61593184153564",
     "followers": 1131,
