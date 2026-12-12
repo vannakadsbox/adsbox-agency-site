@@ -5,6 +5,61 @@ window.ACCOUNTS = {
   "price_per_1k": 0.0,
   "items": [
    {
+    "name": "TVAi",
+    "url": "https://www.facebook.com/profile.php?id=61593184153564",
+    "followers": 1131,
+    "picture": "assets/accounts/fb-61593184153564.webp",
+    "cover": "assets/accounts/fb-61593184153564-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "ពីភពរឿងដ្រាម៉ា",
+    "url": "https://www.facebook.com/profile.php?id=61593683866232",
+    "followers": 3985,
+    "picture": "assets/accounts/fb-61593683866232.webp",
+    "cover": "assets/accounts/fb-61593683866232-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "The Mart Premium Groups",
+    "url": "https://www.facebook.com/profile.php?id=100088354539320",
+    "followers": 1577,
+    "picture": "assets/accounts/fb-100088354539320.webp",
+    "cover": "assets/accounts/fb-100088354539320-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "BroDrama",
+    "url": "https://www.facebook.com/profile.php?id=61594175510621",
+    "followers": 6559,
+    "picture": "assets/accounts/fb-61594175510621.webp",
+    "cover": "assets/accounts/fb-61594175510621-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "ជាងសម្រាយAi",
+    "url": "https://www.facebook.com/profile.php?id=61593963014244",
+    "followers": 1683,
+    "picture": "assets/accounts/fb-61593963014244.webp",
+    "cover": "assets/accounts/fb-61593963014244-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
     "name": "Kanya-Vanna",
     "url": "https://www.facebook.com/profile.php?id=100093175773597",
     "followers": 1768,
