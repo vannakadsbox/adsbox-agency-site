@@ -5,6 +5,127 @@ window.ACCOUNTS = {
   "price_per_1k": 0.0,
   "items": [
    {
+    "name": "ផ្លូវ បំបែក",
+    "url": "https://www.facebook.com/profile.php?id=61591179766159",
+    "followers": 30,
+    "picture": "assets/accounts/fb-61591179766159.webp",
+    "cover": "assets/accounts/fb-61591179766159-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "RXDrama",
+    "url": "https://www.facebook.com/profile.php?id=61591111131287",
+    "followers": 11984,
+    "picture": "assets/accounts/fb-61591111131287.webp",
+    "cover": "assets/accounts/fb-61591111131287-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Culinary arts",
+    "url": "https://www.facebook.com/profile.php?id=61591074461856",
+    "followers": 17,
+    "picture": "assets/accounts/fb-61591074461856.webp",
+    "cover": "assets/accounts/fb-61591074461856-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Drama1",
+    "url": "https://www.facebook.com/profile.php?id=61590867871523",
+    "followers": 4267,
+    "picture": "assets/accounts/fb-61590867871523.webp",
+    "cover": "assets/accounts/fb-61590867871523-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "R X ONE.1",
+    "url": "https://www.facebook.com/profile.php?id=61580294136122",
+    "followers": 5200,
+    "picture": "assets/accounts/fb-61580294136122.webp",
+    "cover": "assets/accounts/fb-61580294136122-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Heng Kanha",
+    "url": "https://www.facebook.com/profile.php?id=61580064023235",
+    "followers": 149,
+    "picture": "assets/accounts/fb-61580064023235.webp",
+    "cover": "assets/accounts/fb-61580064023235-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Soie Pajamas II",
+    "url": "https://www.facebook.com/profile.php?id=61593925754183",
+    "followers": 14320,
+    "picture": "assets/accounts/fb-61593925754183.webp",
+    "cover": "assets/accounts/fb-61593925754183-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "RX Aidrama",
+    "url": "https://www.facebook.com/rx.aidrama",
+    "followers": 10751,
+    "picture": "assets/accounts/fb-rx.aidrama.webp",
+    "cover": "assets/accounts/fb-rx.aidrama-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "AiAidramam",
+    "url": "https://www.facebook.com/profile.php?id=61597049833084",
+    "followers": 2,
+    "picture": "assets/accounts/fb-61597049833084.webp",
+    "cover": "assets/accounts/fb-61597049833084-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "Pich Soriya",
+    "url": "https://www.facebook.com/profile.php?id=61579179523500",
+    "followers": 2380,
+    "picture": "assets/accounts/fb-61579179523500.webp",
+    "cover": "assets/accounts/fb-61579179523500-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
+    "name": "DemoDrama",
+    "url": "https://www.facebook.com/profile.php?id=61597058082798",
+    "followers": 7,
+    "picture": "assets/accounts/fb-61597058082798.webp",
+    "cover": "assets/accounts/fb-61597058082798-cover.webp",
+    "type": "ផេកខ្មែរ",
+    "sold": false,
+    "discount": 0,
+    "updated": "2026-12-12"
+   },
+   {
     "name": "ទូរទស្សAiសម្រាយរឿង",
     "url": "https://www.facebook.com/profile.php?id=61593744698550",
     "followers": 1279,
