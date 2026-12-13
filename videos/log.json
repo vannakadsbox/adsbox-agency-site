@@ -6369,6 +6369,24 @@
         },
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox30-v20-phone-photo",
+      "facebook": {
+        "video_id": "1962963514700551",
+        "url": "https://www.facebook.com/reel/1962963514700551",
+        "state": "scheduled",
+        "scheduled_for": "2026-12-25T11:00:00+07:00",
+        "at": "2026-12-13T17:46:51+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "publish_phase": {
+          "status": "complete",
+          "publish_status": "scheduled",
+          "publish_time": "2026-12-25T04:00:00+0000"
+        },
+        "cover": "set"
+      }
     }
   ]
 }
