@@ -6531,6 +6531,24 @@
         },
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox30-v26-reply-comments",
+      "facebook": {
+        "video_id": "1161810780112599",
+        "url": "https://www.facebook.com/reel/1161810780112599",
+        "state": "scheduled",
+        "scheduled_for": "2027-01-03T11:00:00+07:00",
+        "at": "2026-12-13T17:51:50+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "publish_phase": {
+          "status": "complete",
+          "publish_status": "scheduled",
+          "publish_time": "2027-01-03T04:00:00+0000"
+        },
+        "cover": "set"
+      }
     }
   ]
 }
