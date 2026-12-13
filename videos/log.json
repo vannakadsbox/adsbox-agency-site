@@ -6549,6 +6549,24 @@
         },
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox30-v27-which-post-boost",
+      "facebook": {
+        "video_id": "1114096288333244",
+        "url": "https://www.facebook.com/reel/1114096288333244",
+        "state": "scheduled",
+        "scheduled_for": "2027-01-04T11:00:00+07:00",
+        "at": "2026-12-13T17:52:32+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "publish_phase": {
+          "status": "complete",
+          "publish_status": "scheduled",
+          "publish_time": "2027-01-04T04:00:00+0000"
+        },
+        "cover": "set"
+      }
     }
   ]
 }
