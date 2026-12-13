@@ -17,9 +17,12 @@ def main():
     log = json.load(open(logp)) if os.path.exists(logp) else {}
     name, pt = F.page_token()
     if "--check" in a:
-        for d, r in sorted(log.items()):
-            x = F.graph("GET", r["post_id"], {"fields": "is_published,scheduled_publish_time", "access_token": pt})
-            print(d, r["post_id"], "published" if x.get("is_published") else f"scheduled {x.get('scheduled_publish_time')}", (x.get("error") or {}).get("message", ""))
+        x = F.graph("GET", f"{F.PAGE_ID}/scheduled_posts", {"fields": "id,scheduled_publish_time,message", "limit": "100", "access_token": pt})
+        if x.get("error"):
+            print("check error:", x["error"].get("message"))
+        for r in x.get("data", []):
+            print("scheduled:", r.get("scheduled_publish_time"), r.get("id"), (r.get("message") or "")[:40].replace("\n", " "))
+        print("total scheduled posts on the Page:", len(x.get("data", [])))
         return 0
     only = a[a.index("--only") + 1] if "--only" in a else None
     hour = int(a[a.index("--hour") + 1]) if "--hour" in a else 19
