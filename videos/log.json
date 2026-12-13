@@ -6171,6 +6171,24 @@
         "status": "ready",
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox30-v07-tumnuk-chet",
+      "facebook": {
+        "video_id": "2054898135200926",
+        "url": "https://www.facebook.com/reel/2054898135200926",
+        "state": "scheduled",
+        "scheduled_for": "2026-12-14T11:00:00+07:00",
+        "at": "2026-12-13T17:38:41+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "publish_phase": {
+          "status": "complete",
+          "publish_status": "scheduled",
+          "publish_time": "2026-12-14T04:00:00+0000"
+        },
+        "cover": "set"
+      }
     }
   ]
 }
