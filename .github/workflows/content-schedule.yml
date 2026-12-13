@@ -15,7 +15,7 @@ on:
       step:
         description: "upload = only put the video in the archive · telegram = send the copy · post = publish now · status = show the schedule"
         type: choice
-        options: [status, upload, telegram, post, schedule]
+        options: [status, upload, telegram, post, schedule, posters]
         default: status
       date:
         description: "YYYY-MM-DD (Phnom Penh). Empty = today"
@@ -55,7 +55,7 @@ jobs:
           echo "date=$D step=$STEP slug=$SLUG"
           echo "date=$D" >> "$GITHUB_OUTPUT"; echo "step=$STEP" >> "$GITHUB_OUTPUT"; echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
           if [ "$STEP" = status ]; then python3 -c "import json;[print(k,v) for k,v in sorted(json.load(open('q/schedule.json')).items())]"; fi
-          if [ "$STEP" = schedule ]; then exit 0; fi
+          if [ "$STEP" = schedule ] || [ "$STEP" = posters ]; then exit 0; fi
           if [ -n "$SLUG" ] && [ ! -f "videos/scripts/$SLUG.json" ] && [ -f "q/scripts/$SLUG.json" ]; then cp "q/scripts/$SLUG.json" videos/scripts/; fi
       - name: Schedule Reels on Facebook (11:00 on their date)
         if: steps.pick.outputs.step == 'schedule'
@@ -66,8 +66,17 @@ jobs:
           D="${{ github.event.inputs.date }}"
           if [ "${{ github.event.inputs.date }}" = check ]; then python3 tools/reel/fb_schedule.py --check $(python3 -c "import json;print(' '.join((v.get('facebook') or {}).get('video_id','') for v in json.load(open('videos/log.json'))['videos'] if (v.get('facebook') or {}).get('state')=='scheduled'))"); exit 0; fi
           python3 tools/reel/fb_schedule.py q/schedule.json q/queue ${D:+--only $D}
+      - name: Schedule tip posters on Facebook (19:00 on their date)
+        if: steps.pick.outputs.step == 'posters'
+        run: |
+          D="${{ github.event.inputs.date }}"
+          if [ "$D" = check ]; then python3 tools/reel/fb_poster_schedule.py q --check; exit 0; fi
+          set +e; python3 tools/reel/fb_poster_schedule.py q ${D:+--only $D}; rc=$?; set -e
+          cd q && git config user.name "ADS BOX video bot" && git config user.email "noreply@anthropic.com"
+          git add posters/log.json 2>/dev/null && git commit -q -m "Posters scheduled [skip ci]" && (git push -q || (git pull -q --rebase && git push -q)) || true
+          exit $rc
       - name: Make sure the video is in the archive
-        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step != 'status' && steps.pick.outputs.step != 'schedule'
+        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step != 'status' && steps.pick.outputs.step != 'schedule' && steps.pick.outputs.step != 'posters'
         env: { SLUG: "${{ steps.pick.outputs.slug }}" }
         run: |
           have=$(gh release view video-archive --json assets --jq '.assets[].name' | grep -cx -e "$SLUG.mp4" -e "$SLUG-thumb.jpg" || true)
