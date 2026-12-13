@@ -53,6 +53,14 @@ def schedule_one(slug, mp4, thumb, when, name, pt):
 
 def main():
     args = sys.argv[1:]
+    if args and args[0] == "--check":  # --check VIDEO_ID: show whether Facebook holds it as scheduled
+        name, pt = F.page_token()
+        for vid in args[1:]:
+            r = F.graph("GET", vid, {"fields": "published,scheduled_publish_time,status,created_time", "access_token": pt})
+            st = r.get("status") or {}
+            print(f"{vid}: published={r.get('published')} scheduled_publish_time={r.get('scheduled_publish_time')} "
+                  f"video={st.get('video_status')} publishing={st.get('publishing_phase')} err={(r.get('error') or {}).get('message')}")
+        return 0
     sched, qdir = json.load(open(args[0])), args[1]
     only = args[args.index("--only") + 1] if "--only" in args else None
     hour = int(args[args.index("--hour") + 1]) if "--hour" in args else 11

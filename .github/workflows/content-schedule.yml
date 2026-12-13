@@ -64,6 +64,7 @@ jobs:
           cp -n q/scripts/*.json videos/scripts/ 2>/dev/null || true
           git add videos/scripts && (git commit -q -m "Scripts for scheduled Reels [skip ci]" && git push -q || true)
           D="${{ github.event.inputs.date }}"
+          if [ "${{ github.event.inputs.date }}" = check ]; then python3 tools/reel/fb_schedule.py --check $(python3 -c "import json;print(' '.join((v.get('facebook') or {}).get('video_id','') for v in json.load(open('videos/log.json'))['videos'] if (v.get('facebook') or {}).get('state')=='scheduled'))"); exit 0; fi
           python3 tools/reel/fb_schedule.py q/schedule.json q/queue ${D:+--only $D}
       - name: Make sure the video is in the archive
         if: steps.pick.outputs.slug != '' && steps.pick.outputs.step != 'status' && steps.pick.outputs.step != 'schedule'
