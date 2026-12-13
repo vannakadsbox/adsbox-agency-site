@@ -6261,6 +6261,24 @@
         },
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox30-v14-3-second-hook",
+      "facebook": {
+        "video_id": "4721337864777543",
+        "url": "https://www.facebook.com/reel/4721337864777543",
+        "state": "scheduled",
+        "scheduled_for": "2026-12-19T11:00:00+07:00",
+        "at": "2026-12-13T17:43:36+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "publish_phase": {
+          "status": "complete",
+          "publish_status": "scheduled",
+          "publish_time": "2026-12-19T04:00:00+0000"
+        },
+        "cover": "set"
+      }
     }
   ]
 }
