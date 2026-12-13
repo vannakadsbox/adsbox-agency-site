@@ -6513,6 +6513,24 @@
         },
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox30-v25-brand-consistency",
+      "facebook": {
+        "video_id": "2157579605130079",
+        "url": "https://www.facebook.com/reel/2157579605130079",
+        "state": "scheduled",
+        "scheduled_for": "2027-01-02T11:00:00+07:00",
+        "at": "2026-12-13T17:51:07+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "publish_phase": {
+          "status": "complete",
+          "publish_status": "scheduled",
+          "publish_time": "2027-01-02T04:00:00+0000"
+        },
+        "cover": "set"
+      }
     }
   ]
 }
