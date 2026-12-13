@@ -15,7 +15,7 @@ on:
       step:
         description: "upload = only put the video in the archive · telegram = send the copy · post = publish now · status = show the schedule"
         type: choice
-        options: [status, upload, telegram, post]
+        options: [status, upload, telegram, post, schedule]
         default: status
       date:
         description: "YYYY-MM-DD (Phnom Penh). Empty = today"
@@ -28,7 +28,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 150
     env:
       GH_TOKEN: ${{ github.token }}
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -55,9 +55,18 @@ jobs:
           echo "date=$D step=$STEP slug=$SLUG"
           echo "date=$D" >> "$GITHUB_OUTPUT"; echo "step=$STEP" >> "$GITHUB_OUTPUT"; echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
           if [ "$STEP" = status ]; then python3 -c "import json;[print(k,v) for k,v in sorted(json.load(open('q/schedule.json')).items())]"; fi
+          if [ "$STEP" = schedule ]; then exit 0; fi
           if [ -n "$SLUG" ] && [ ! -f "videos/scripts/$SLUG.json" ] && [ -f "q/scripts/$SLUG.json" ]; then cp "q/scripts/$SLUG.json" videos/scripts/; fi
+      - name: Schedule Reels on Facebook (11:00 on their date)
+        if: steps.pick.outputs.step == 'schedule'
+        run: |
+          git config user.name "ADS BOX video bot"; git config user.email "noreply@anthropic.com"
+          cp -n q/scripts/*.json videos/scripts/ 2>/dev/null || true
+          git add videos/scripts && (git commit -q -m "Scripts for scheduled Reels [skip ci]" && git push -q || true)
+          D="${{ github.event.inputs.date }}"
+          python3 tools/reel/fb_schedule.py q/schedule.json q/queue ${D:+--only $D}
       - name: Make sure the video is in the archive
-        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step != 'status'
+        if: steps.pick.outputs.slug != '' && steps.pick.outputs.step != 'status' && steps.pick.outputs.step != 'schedule'
         env: { SLUG: "${{ steps.pick.outputs.slug }}" }
         run: |
           have=$(gh release view video-archive --json assets --jq '.assets[].name' | grep -cx -e "$SLUG.mp4" -e "$SLUG-thumb.jpg" || true)
@@ -93,7 +102,7 @@ jobs:
         run: |
           set -e
           done=$(python3 -c "import json,os;d=json.load(open('videos/log.json'));r=[v for v in d.get('videos',[]) if v.get('slug')==os.environ['SLUG']];print(((r[0].get('facebook') or {}).get('state')) if r else '')")
-          if [ "$done" = published ]; then echo "::notice::$SLUG already on the Page"; exit 0; fi
+          if [ "$done" = published ] || [ "$done" = scheduled ]; then echo "::notice::$SLUG already $done on the Page"; exit 0; fi
           if [ "${{ github.event_name }}" = schedule ]; then
             now=$(date -u +%s); target=$(date -u -d "$(date -u +%F) 04:00:00" +%s)
             [ $target -gt $now ] && [ $((target-now)) -lt 1800 ] && sleep $((target-now))
