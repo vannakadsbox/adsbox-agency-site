@@ -1,0 +1,47 @@
+{
+  "slug": "adsbox30-v21-caption-formula",
+  "video_title": "សរសេរ Caption លក់ ៣ ជំហាន",
+  "topic": "សរសេរ Caption លក់ ៣ ជំហាន",
+  "thumbnail_text": "Caption លក់ ៣ ជំហាន",
+  "description": "Caption ល្អ មិនចាំបាច់វែង ✍️ បញ្ហា → ដំណោះស្រាយ → ប្រាប់ឲ្យធ្វើ។ សាកសរសេរ Caption ទំនិញបងក្នុង Comment 👇\n\n#លក់អនឡាញ #ADSBOX #Caption",
+  "facebook_caption": "Caption ល្អ មិនចាំបាច់វែង ✍️ បញ្ហា → ដំណោះស្រាយ → ប្រាប់ឲ្យធ្វើ។ សាកសរសេរ Caption ទំនិញបងក្នុង Comment 👇\n\n#លក់អនឡាញ #ADSBOX #Caption",
+  "scenes": [
+    {
+      "role": "scene",
+      "lines": [
+        "Caption បងមានតែ «តម្លៃ… Inbox មក»?"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "រូបមន្ត ៣ ជំហាន៖"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "«ពាក់ស្បែកជើងយូរ ឈឺជើង?»"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "Caption ល្អ មិនចាំបាច់វែងទេ"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "សាកសរសេរ Caption ទំនិញបងក្នុង Comment"
+      ]
+    }
+  ],
+  "article": {
+    "url": "https://adsbox.agency/"
+  },
+  "source": "content-studio series30 (adsbox-ai-video-studio)",
+  "scheduled_for": "2026-12-26 11:00 Asia/Phnom_Penh",
+  "duration": 40.0,
+  "written_at": "2026-12-11T17:08:48+00:00"
+}

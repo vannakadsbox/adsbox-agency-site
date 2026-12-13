@@ -1,0 +1,47 @@
+{
+  "slug": "adsbox30-v34-ask-for-help",
+  "video_title": "ពេលណាគួររកអ្នកជួយ Boost",
+  "topic": "ពេលណាគួររកអ្នកជួយ Boost",
+  "thumbnail_text": "ធ្វើខ្លួនឯង ឬរកអ្នកជួយ?",
+  "description": "Boost ខ្លួនឯង ឬរកអ្នកជួយ? 🤔 សញ្ញា ៣ ដែលប្រាប់ថាដល់ពេលហើយ។ បងកំពុង Boost ខ្លួនឯងទេ? 👇\n\n#លក់អនឡាញ #ADSBOX #Boost",
+  "facebook_caption": "Boost ខ្លួនឯង ឬរកអ្នកជួយ? 🤔 សញ្ញា ៣ ដែលប្រាប់ថាដល់ពេលហើយ។ បងកំពុង Boost ខ្លួនឯងទេ? 👇\n\n#លក់អនឡាញ #ADSBOX #Boost",
+  "scenes": [
+    {
+      "role": "scene",
+      "lines": [
+        "Boost ខ្លួនឯងបានទេ? បាន។"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "សញ្ញា ៣៖"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "អ្នកជួយល្អ មិនសន្យាចំនួន Order ពិតប្រាកដ"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "នៅ ADS BOX Page នីមួយៗ មាន Project Manager ១ នាក់"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "បង Boost ខ្លួនឯង ឬមានអ្នកជួយ?"
+      ]
+    }
+  ],
+  "article": {
+    "url": "https://adsbox.agency/"
+  },
+  "source": "content-studio series30 (adsbox-ai-video-studio)",
+  "scheduled_for": "2027-01-11 11:00 Asia/Phnom_Penh",
+  "duration": 43.1,
+  "written_at": "2026-12-11T17:33:21+00:00"
+}

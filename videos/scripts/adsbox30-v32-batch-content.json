@@ -1,0 +1,47 @@
+{
+  "slug": "adsbox30-v32-batch-content",
+  "video_title": "ថតមួយថ្ងៃ ប្រើមួយសប្តាហ៍",
+  "topic": "ថតមួយថ្ងៃ ប្រើមួយសប្តាហ៍",
+  "thumbnail_text": "ថត ១ ថ្ងៃ ប្រើ ១ សប្តាហ៍",
+  "description": "គ្មានពេលធ្វើ Content រាល់ថ្ងៃ? 📅 ថតមួយថ្ងៃ ប្រើមួយសប្តាហ៍។ បងធ្វើ Content ថ្ងៃណាខ្លះ? 👇\n\n#លក់អនឡាញ #ADSBOX #Content",
+  "facebook_caption": "គ្មានពេលធ្វើ Content រាល់ថ្ងៃ? 📅 ថតមួយថ្ងៃ ប្រើមួយសប្តាហ៍។ បងធ្វើ Content ថ្ងៃណាខ្លះ? 👇\n\n#លក់អនឡាញ #ADSBOX #Content",
+  "scenes": [
+    {
+      "role": "scene",
+      "lines": [
+        "រវល់លក់ វេចខ្ចប់ ឆ្លើយសារ…"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "ជ្រើសថ្ងៃមួយក្នុងមួយសប្តាហ៍"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "មុនថត៖ បញ្ជីប្រធានបទ"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "Content ទៀងទាត់ មិនមែនមកពីមានពេលច្រើន"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "បងធ្វើ Content ថ្ងៃណាខ្លះ?"
+      ]
+    }
+  ],
+  "article": {
+    "url": "https://adsbox.agency/"
+  },
+  "source": "content-studio series30 (adsbox-ai-video-studio)",
+  "scheduled_for": "2027-01-09 11:00 Asia/Phnom_Penh",
+  "duration": 33.3,
+  "written_at": "2026-12-11T17:29:52+00:00"
+}

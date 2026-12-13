@@ -1,0 +1,47 @@
+{
+  "slug": "adsbox30-v31-bundle-upsell",
+  "video_title": "បង្កើនតម្លៃ Order មួយ ដោយមិនបង្កើន Boost",
+  "topic": "បង្កើនតម្លៃ Order មួយ ដោយមិនបង្កើន Boost",
+  "thumbnail_text": "Order ១ តម្លៃខ្ពស់ជាង",
+  "description": "Order ចំនួនដដែល តែចំណេញច្រើនជាង 💡 សាកឈុត (Bundle) និងទំនិញបន្ថែម។ ហាងបងមានឈុតអ្វីខ្លះ? 👇\n\n#លក់អនឡាញ #ADSBOX #ចំណេញ",
+  "facebook_caption": "Order ចំនួនដដែល តែចំណេញច្រើនជាង 💡 សាកឈុត (Bundle) និងទំនិញបន្ថែម។ ហាងបងមានឈុតអ្វីខ្លះ? 👇\n\n#លក់អនឡាញ #ADSBOX #ចំណេញ",
+  "scenes": [
+    {
+      "role": "scene",
+      "lines": [
+        "ចង់ចំណេញច្រើន តែមិនចង់បង្កើន Boost?"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "លុយ Boost សម្រាប់ Order មួយ ប្រហែលដដែល"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "ឈុត ២ មុខ តម្លៃពិសេស"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "គណនាជាមុន"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "ហាងបងមានឈុតអ្វីខ្លះ?"
+      ]
+    }
+  ],
+  "article": {
+    "url": "https://adsbox.agency/"
+  },
+  "source": "content-studio series30 (adsbox-ai-video-studio)",
+  "scheduled_for": "2027-01-08 11:00 Asia/Phnom_Penh",
+  "duration": 33.5,
+  "written_at": "2026-12-11T17:28:08+00:00"
+}

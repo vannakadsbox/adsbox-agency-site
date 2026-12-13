@@ -1,0 +1,47 @@
+{
+  "slug": "adsbox30-v29-protect-page",
+  "video_title": "ការពារ Page កុំឲ្យបាត់",
+  "topic": "ការពារ Page កុំឲ្យបាត់",
+  "thumbnail_text": "ការពារ Page ៤ យ៉ាង",
+  "description": "Page បាត់ = បាត់អតិថិជនទាំងអស់ 🔐 ធ្វើ ៤ យ៉ាងនេះថ្ងៃនេះ។ Page បងបើក 2FA ហើយឬនៅ? 👇\n\n#លក់អនឡាញ #ADSBOX #សុវត្ថិភាព",
+  "facebook_caption": "Page បាត់ = បាត់អតិថិជនទាំងអស់ 🔐 ធ្វើ ៤ យ៉ាងនេះថ្ងៃនេះ។ Page បងបើក 2FA ហើយឬនៅ? 👇\n\n#លក់អនឡាញ #ADSBOX #សុវត្ថិភាព",
+  "scenes": [
+    {
+      "role": "scene",
+      "lines": [
+        "Page ដែលកសាងច្រើនឆ្នាំ អាចបាត់ក្នុងមួយថ្ងៃ"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "ធ្វើ ៤ យ៉ាងថ្ងៃនេះ៖"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "៣ · កុំចុច Link «Page នឹងត្រូវបិទ»"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "ការពារមុន ងាយជាងដោះស្រាយក្រោយ។"
+      ]
+    },
+    {
+      "role": "scene",
+      "lines": [
+        "Page បងបើក Two-Factor ហើយឬនៅ?"
+      ]
+    }
+  ],
+  "article": {
+    "url": "https://adsbox.agency/"
+  },
+  "source": "content-studio series30 (adsbox-ai-video-studio)",
+  "scheduled_for": "2027-01-06 11:00 Asia/Phnom_Penh",
+  "duration": 38.2,
+  "written_at": "2026-12-11T17:25:32+00:00"
+}
