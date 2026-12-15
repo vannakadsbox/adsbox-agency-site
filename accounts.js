@@ -863,17 +863,6 @@ window.ACCOUNTS = {
     "updated": "2026-12-15"
    },
    {
-    "name": "Monmin Clothes ll | Poipet",
-    "url": "https://www.facebook.com/profile.php?id=61593649553343",
-    "followers": 14564,
-    "picture": "assets/accounts/fb-61593649553343.webp",
-    "cover": "assets/accounts/fb-61593649553343-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-15"
-   },
-   {
     "name": "5G Shop",
     "url": "https://www.facebook.com/profile.php?id=61593890489273",
     "followers": 11281,
