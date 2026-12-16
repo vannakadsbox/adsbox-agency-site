@@ -13,7 +13,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
    },
    {
     "name": "SRdrama",
@@ -40,13 +40,13 @@ window.ACCOUNTS = {
    {
     "name": "RSR",
     "url": "https://www.facebook.com/rsr.769221",
-    "followers": 2425,
+    "followers": 2422,
     "picture": "assets/accounts/fb-rsr.769221.webp",
     "cover": "assets/accounts/fb-rsr.769221-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
    },
    {
     "name": "ផ្លូវ បំបែក",
@@ -93,17 +93,6 @@ window.ACCOUNTS = {
     "updated": "2026-12-16"
    },
    {
-    "name": "ក្រុមហ៊ុន ទឹកចិត្តកសិករ បវេល",
-    "url": "https://www.facebook.com/profile.php?id=61580294136122",
-    "followers": 6172,
-    "picture": "assets/accounts/fb-61580294136122.webp",
-    "cover": "assets/accounts/fb-61580294136122-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-16"
-   },
-   {
     "name": "Heng Kanha",
     "url": "https://www.facebook.com/profile.php?id=61580064023235",
     "followers": 149,
@@ -134,7 +123,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
    },
    {
     "name": "AiAidramam",
@@ -285,17 +274,6 @@ window.ACCOUNTS = {
     "followers": 1130,
     "picture": "assets/accounts/fb-61593184153564.webp",
     "cover": "assets/accounts/fb-61593184153564-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-16"
-   },
-   {
-    "name": "L Shops",
-    "url": "https://www.facebook.com/profile.php?id=61593683866232",
-    "followers": 9387,
-    "picture": "assets/accounts/fb-61593683866232.webp",
-    "cover": "assets/accounts/fb-61593683866232-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
