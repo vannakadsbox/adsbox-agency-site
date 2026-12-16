@@ -6693,6 +6693,96 @@
         },
         "cover": "set"
       }
+    },
+    {
+      "slug": "adsbox-tip01-messages",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-16T22:40:55+07:00",
+      "rendered_at": "2026-12-16T22:40:55+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49835700766",
+      "duration": 33.9,
+      "size_mb": 3.7,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 406,
+        "chat": "configured",
+        "at": "2026-12-16T22:40:55+07:00",
+        "file_id": "BAACAgUAAxkDAAIBlmsisP_nMQ0YavdgmWO1pabdCbesAAIsKwAC2PkYVXram0QxkQOqPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 406,
+            "file_name": "adsbox-tip01-messages.mp4",
+            "file_size": 3698968,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBlmsisP_nMQ0YavdgmWO1pabdCbesAAIsKwAC2PkYVXram0QxkQOqPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 407
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 408,
+            "file_name": "adsbox-tip01-messages-thumbnail.jpg",
+            "file_size": 162396
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3698968,
+          "thumbnail": 162396
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 891159089,
+            "name": "adsbox-tip01-messages-thumb.jpg",
+            "size": 162396,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip01-messages-thumb.jpg"
+          },
+          {
+            "id": 891159088,
+            "name": "adsbox-tip01-messages.mp4",
+            "size": 3698968,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip01-messages.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 33.9,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.6 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip01-messages",
+      "video_id": 891159088,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip01-messages.mp4",
+      "created_at": "2026-12-16T22:40:55+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
