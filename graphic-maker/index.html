@@ -647,7 +647,7 @@ footer.fine a{color:var(--muted)}
     <div class="row" style="justify-content:space-between"><h3 id="dlgT">រូបរបស់អ្នករួចរាល់ 🎉</h3><button class="btn" type="button" id="close">បិទ</button></div>
     <img class="out" id="outImg" alt="រូបទំនិញដែលបានបង្កើត">
     <a class="btn gold big" id="dl" download="adsbox-graphic.png" style="text-align:center;text-decoration:none">⬇ រក្សាទុក PNG</a>
-    <p class="note" style="margin:0">ប្រសិនបើមិនទាញយក៖ ចុចសង្កត់លើរូប (ទូរស័ព្ទ) ឬ Right-click → Save image (កុំព្យូទ័រ)។</p>
+    <p class="note" id="dlNote" style="margin:0">ប្រសិនបើមិនទាញយក៖ ចុចសង្កត់លើរូប (ទូរស័ព្ទ) ឬ Right-click → Save image (កុំព្យូទ័រ)។</p>
   </div>
 </dialog>
 
@@ -2341,15 +2341,36 @@ pv.addEventListener("pointermove", (ev) => {
 window.elPanelSync = elPanelSync; window.__gmEls = () => S.els.map((e) => ({ k: e.k, s: e.s, x: +e.x.toFixed(3), y: +e.y.toFixed(3), w: +e.w.toFixed(3) })); window.__gmSel = () => S.esel; window.__fxTest = (c, e, w, h) => elTitle(c, e, w, h, S.color || "#0059e0"); window.__gmBox = () => { const q = ELH.find((z) => z.i === S.esel); return q && { cx: Math.round(q.cx), cy: Math.round(q.cy), w: Math.round(q.w), h: Math.round(q.h) }; }; window.elSync = elSync; window.elDel = elDel; window.__gmBgT = () => JSON.parse(JSON.stringify(S.bgT || {}));
 elPanelSync(); elSync();
 // export and save
-let dls = null, lastBlob = null;
+let dls = null, lastBlob = null, lastFile = null;
+// Phones: iPhone/iPad save through the share sheet ("Save Image" puts it in Photos);
+// Android downloads straight away, and the Gallery shows it in its Download album.
+const UA = navigator.userAgent, IOS = /iPhone|iPad|iPod/i.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1), ANDROID = /Android/i.test(UA);
+const canShareFile = (f) => { try { return !!(navigator.share && navigator.canShare && navigator.canShare({ files: [f] })); } catch (e) { return false; } };
+const DL_NOTE = {
+  ios: "ចុច «រក្សាទុកក្នុង Photos» រួចជ្រើស «Save Image» ក្នុងផ្ទាំងដែលលោតឡើង។ បើមិនឃើញ៖ ចុចសង្កត់លើរូប → Save to Photos។",
+  iosOld: "ចុចសង្កត់លើរូប → «Save to Photos» ដើម្បីរក្សាទុកក្នុង Photos។",
+  android: "រូបនឹងចូលក្នុង Gallery (អាល់ប៊ុម Download)។ បើមិនទាញយក៖ ចុចសង្កត់លើរូប → Download image។",
+  desktop: "ប្រសិនបើមិនទាញយក៖ ចុចសង្កត់លើរូប (ទូរស័ព្ទ) ឬ Right-click → Save image (កុំព្យូទ័រ)។"
+};
 if (window.claude && window.claude.use) window.claude.use("downloads").then((n) => { dls = n; }).catch(() => {});
 $("export").addEventListener("click", () => {
   const cv = document.createElement("canvas"); cv.width = S.W; cv.height = S.H; draw(cv.getContext("2d"), S.W, S.H, S.tpl, false);
-  cv.toBlob((blob) => { lastBlob = blob; const url = URL.createObjectURL(blob); $("outImg").src = url; $("dl").href = url; $("dl").textContent = "⬇ រក្សាទុក PNG";
+  cv.toBlob((blob) => { lastBlob = blob; const url = URL.createObjectURL(blob); $("outImg").src = url; $("dl").href = url;
     $("dl").download = `adsbox-${(val("code") || S.tpl).replace(/[^\w-]+/g, "") || "graphic"}-${S.W}x${S.H}.png`;
+    try { lastFile = new File([blob], $("dl").download, { type: "image/png" }); } catch (e) { lastFile = null; }
+    const share = IOS && lastFile && canShareFile(lastFile);
+    $("dl").textContent = share ? "⬇ រក្សាទុកក្នុង Photos" : ANDROID ? "⬇ រក្សាទុកក្នុង Gallery" : "⬇ រក្សាទុក PNG";
+    $("dl").dataset.share = share ? "1" : "";
+    $("dlNote").textContent = share ? DL_NOTE.ios : IOS ? DL_NOTE.iosOld : ANDROID ? DL_NOTE.android : DL_NOTE.desktop;
     const dg = $("dlg"); if (dg.showModal) dg.showModal(); else dg.setAttribute("open", ""); }, "image/png");
 });
 $("dl").addEventListener("click", async (e) => {
+  if ($("dl").dataset.share && lastFile) {   // iPhone/iPad: open the share sheet, where "Save Image" saves to Photos
+    e.preventDefault();
+    try { await navigator.share({ files: [lastFile] }); $("dl").textContent = "✓ រួចរាល់"; }
+    catch (err) { if (!err || err.name !== "AbortError") { $("dl").textContent = "ចុចសង្កត់លើរូប → Save to Photos"; $("dlNote").textContent = DL_NOTE.iosOld; } }
+    return;
+  }
   if (!dls || !lastBlob) return;            // normal website: the link downloads
   e.preventDefault();
   try { await dls.save({ filename: $("dl").download, data: lastBlob }); $("dl").textContent = "✓ បានរក្សាទុក"; }
