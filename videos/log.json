@@ -6782,7 +6782,16 @@
       "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip01-messages.mp4",
       "created_at": "2026-12-16T22:40:55+07:00",
       "telegram_status": "delivered",
-      "production_status": "complete"
+      "production_status": "complete",
+      "facebook": {
+        "video_id": "1850793859398040",
+        "url": "https://www.facebook.com/reel/1850793859398040",
+        "state": "published",
+        "at": "2026-12-16T22:42:54+07:00",
+        "page": "Hor Vannak - ហ៊ វណ្ណណាក់",
+        "status": "ready",
+        "cover": "set"
+      }
     }
   ]
 }
