@@ -7152,6 +7152,96 @@
       "created_at": "2026-12-17T11:58:05+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip30-weekly-routine",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T11:59:50+07:00",
+      "rendered_at": "2026-12-17T11:59:50+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49979951769",
+      "duration": 35.2,
+      "size_mb": 3.3,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 428,
+        "chat": "configured",
+        "at": "2026-12-17T11:59:50+07:00",
+        "file_id": "BAACAgUAAxkDAAIBrGsjbEEU8EC0Ne0tex03ya50aTU5AAILJAAC2PkgVR0h8xDr77GmPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 428,
+            "file_name": "adsbox-tip30-weekly-routine.mp4",
+            "file_size": 3341104,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBrGsjbEEU8EC0Ne0tex03ya50aTU5AAILJAAC2PkgVR0h8xDr77GmPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 429
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 430,
+            "file_name": "adsbox-tip30-weekly-routine-thumbnail.jpg",
+            "file_size": 129031
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3341104,
+          "thumbnail": 129031
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894079965,
+            "name": "adsbox-tip30-weekly-routine-thumb.jpg",
+            "size": 129031,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip30-weekly-routine-thumb.jpg"
+          },
+          {
+            "id": 894079959,
+            "name": "adsbox-tip30-weekly-routine.mp4",
+            "size": 3341104,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip30-weekly-routine.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 35.17,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.7 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip30-weekly-routine",
+      "video_id": 894079959,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip30-weekly-routine.mp4",
+      "created_at": "2026-12-17T11:59:50+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
