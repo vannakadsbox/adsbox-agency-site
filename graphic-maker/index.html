@@ -1662,11 +1662,11 @@ T.bgphoto = (c, W, H, d, P) => bgPoster(c, W, H, d, P, (L) => {
 // Layers: background scene → stands and screens → product photo → titles and stickers → built-in texts.
 const EL = {
   title: { name: "ចំណងជើង", styles: ["Blue Gradient", "Gold Luxury", "Neon Glow", "Ribbon", "Sticker", "3D Shadow", "Minimal", "Pill", "Candy 3D", "Sticker Pop", "Retro Stack", "Bubble", "Rainbow", "Comic Burst", "Badge Banner", "Collage", "Halftone Pop", "Crayon"] },
-  screen: { name: "ស៊ុមវីដេអូ", styles: ["Wall TV", "Monitor", "Phone", "Laptop", "Round"] },
+  screen: { name: "ស៊ុមវីដេអូ", styles: ["Wall TV", "Monitor", "Phone", "Laptop", "Round", "Wall TV 9:16"] },
   stand: { name: "ជើងតាំង", styles: ["Blue Podium", "Silver Podium", "Gold Podium", "Glass Counter", "Two Steps", "Light Shelf"] },
   sticker: { name: "ស្ទីកឃ័រ", styles: ["Sale Burst", "Price Tag", "Free Delivery", "COD", "Voucher", "NEW", "Sparkle"] },
 };
-const EL_ASPECT = { screen: [0.58, 0.78, 2.0, 0.66, 1], stand: [0.42, 0.42, 0.42, 0.46, 0.6, 0.14], sticker: [1, 0.66, 0.66, 0.66, 0.66, 1, 1] };
+const EL_ASPECT = { screen: [0.58, 0.78, 2.0, 0.66, 1, 16 / 9], stand: [0.42, 0.42, 0.42, 0.46, 0.6, 0.14], sticker: [1, 0.66, 0.66, 0.66, 0.66, 1, 1] };
 const EL_TEXT = { sticker: ["SALE", "", "ដឹកជញ្ជូនឥតគិតថ្លៃ", "ទូទាត់ពេលទទួល", "Voucher បញ្ចុះបន្ថែម", "NEW", ""] };
 let ELH = [];
 const elH = (e) => e.k === "title" ? e.w * (e.s >= 8 ? (e.t2 ? 0.5 : 0.3) : e.t2 ? 0.36 : 0.24) : e.w * EL_ASPECT[e.k][e.s];
@@ -1813,8 +1813,8 @@ function elScreenInner(c, e, path, ix, iy, iw, ih) {
 }
 function elScreen(c, e, w, h) {
   const s = e.s;
-  if (s === 0) { const r = h * 0.1; c.save(); c.shadowColor = "rgba(120,170,255,.6)"; c.shadowBlur = h * 0.12; c.fillStyle = "#f4f8ff"; elRound(c, -w / 2, -h / 2, w, h, r); c.fill(); c.restore();
-    const b = h * 0.05; elScreenInner(c, e, () => elRound(c, -w / 2 + b, -h / 2 + b, w - 2 * b, h - 2 * b, r * 0.7), -w / 2 + b, -h / 2 + b, w - 2 * b, h - 2 * b); }
+  if (s === 0 || s === 5) { const m = Math.min(w, h), r = m * 0.1; c.save(); c.shadowColor = "rgba(120,170,255,.6)"; c.shadowBlur = m * 0.12; c.fillStyle = "#f4f8ff"; elRound(c, -w / 2, -h / 2, w, h, r); c.fill(); c.restore();
+    const b = m * 0.05; elScreenInner(c, e, () => elRound(c, -w / 2 + b, -h / 2 + b, w - 2 * b, h - 2 * b, r * 0.7), -w / 2 + b, -h / 2 + b, w - 2 * b, h - 2 * b); }
   else if (s === 1) { const sh = h * 0.8, b = sh * 0.05; c.fillStyle = "#1a1d24"; elRound(c, -w / 2, -h / 2, w, sh, sh * 0.04); c.fill();
     c.fillStyle = "#9aa1ad"; c.fillRect(-w * 0.04, -h / 2 + sh, w * 0.08, h * 0.14); elRound(c, -w * 0.18, h / 2 - h * 0.06, w * 0.36, h * 0.06, h * 0.03); c.fill();
     elScreenInner(c, e, () => { c.beginPath(); c.rect(-w / 2 + b, -h / 2 + b, w - 2 * b, sh - 2 * b); }, -w / 2 + b, -h / 2 + b, w - 2 * b, sh - 2 * b); }
@@ -2262,7 +2262,7 @@ function elPickRender() {
 function elAdd(k, s) {
   if (!isBg()) { S.tpl = "bglab"; document.querySelectorAll(".tpl").forEach((x) => x.setAttribute("aria-pressed", x.dataset.id === S.tpl)); const nm = document.getElementById("tplName"); if (nm) nm.textContent = "Blue Lab"; }
   const n = S.els.filter((e) => e.k === k).length, pos = { title: [0.5, 0.12], screen: [0.5, 0.4], stand: [0.5, 0.8], sticker: [0.8, 0.55] }[k];
-  const e = { k, s, x: pos[0], y: Math.min(0.9, pos[1] + n * 0.04), w: { title: 0.86, screen: s === 2 ? 0.26 : 0.56, stand: s === 5 ? 0.8 : 0.62, sticker: s >= 2 && s <= 4 ? 0.28 : 0.24 }[k], rot: 0, t: "", t2: "", img: null, hole: false };
+  const e = { k, s, x: pos[0], y: Math.min(0.9, pos[1] + n * 0.04), w: { title: 0.86, screen: s === 2 ? 0.26 : s === 5 ? 0.34 : 0.56, stand: s === 5 ? 0.8 : 0.62, sticker: s >= 2 && s <= 4 ? 0.28 : 0.24 }[k], rot: 0, t: "", t2: "", img: null, hole: false };
   if (k === "title") { e.t = val("name") || "ចំណងជើងរបស់អ្នក"; e.t2 = val("promo") || val("sub") || ""; }
   S.els.push(e); S.esel = S.els.length - 1; S.sel = null; elSync(); syncTs(); render();
 }
