@@ -7602,6 +7602,96 @@
       "created_at": "2026-12-17T12:07:15+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip08-inbox-labels",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:09:18+07:00",
+      "rendered_at": "2026-12-17T12:09:18+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49981192585",
+      "duration": 31.8,
+      "size_mb": 3.0,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 443,
+        "chat": "configured",
+        "at": "2026-12-17T12:09:18+07:00",
+        "file_id": "BAACAgUAAxkDAAIBu2sjbnqh3clPCckrSYZAduJsMKMTAAIXJAAC2PkgVWF8cWQU-1VPPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 443,
+            "file_name": "adsbox-tip08-inbox-labels.mp4",
+            "file_size": 3040544,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBu2sjbnqh3clPCckrSYZAduJsMKMTAAIXJAAC2PkgVWF8cWQU-1VPPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 444
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 445,
+            "file_name": "adsbox-tip08-inbox-labels-thumbnail.jpg",
+            "file_size": 168908
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3040544,
+          "thumbnail": 168908
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894114052,
+            "name": "adsbox-tip08-inbox-labels-thumb.jpg",
+            "size": 168908,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip08-inbox-labels-thumb.jpg"
+          },
+          {
+            "id": 894114053,
+            "name": "adsbox-tip08-inbox-labels.mp4",
+            "size": 3040544,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip08-inbox-labels.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 31.8,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.3 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip08-inbox-labels",
+      "video_id": 894114053,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip08-inbox-labels.mp4",
+      "created_at": "2026-12-17T12:09:18+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
