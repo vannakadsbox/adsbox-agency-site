@@ -8772,6 +8772,96 @@
       "created_at": "2026-12-17T12:29:44+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip21-placements",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:31:30+07:00",
+      "rendered_at": "2026-12-17T12:31:30+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49984259649",
+      "duration": 35.3,
+      "size_mb": 3.7,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 482,
+        "chat": "configured",
+        "at": "2026-12-17T12:31:30+07:00",
+        "file_id": "BAACAgUAAxkDAAIB4msjc6xGE7yr783rnen91YYvQARKAAJEJAAC2PkgVUEF4am3m7yZPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 482,
+            "file_name": "adsbox-tip21-placements.mp4",
+            "file_size": 3694684,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIB4msjc6xGE7yr783rnen91YYvQARKAAJEJAAC2PkgVUEF4am3m7yZPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 483
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 484,
+            "file_name": "adsbox-tip21-placements-thumbnail.jpg",
+            "file_size": 169592
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3694684,
+          "thumbnail": 169592
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894184011,
+            "name": "adsbox-tip21-placements-thumb.jpg",
+            "size": 169592,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip21-placements-thumb.jpg"
+          },
+          {
+            "id": 894184005,
+            "name": "adsbox-tip21-placements.mp4",
+            "size": 3694684,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip21-placements.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 35.33,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.5 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip21-placements",
+      "video_id": 894184005,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip21-placements.mp4",
+      "created_at": "2026-12-17T12:31:30+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
