@@ -7242,6 +7242,96 @@
       "created_at": "2026-12-17T11:59:50+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip04-interests",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:01:39+07:00",
+      "rendered_at": "2026-12-17T12:01:39+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49980196853",
+      "duration": 35.8,
+      "size_mb": 3.6,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 431,
+        "chat": "configured",
+        "at": "2026-12-17T12:01:39+07:00",
+        "file_id": "BAACAgUAAxkDAAIBr2sjbK4w8dAoaVHwBicM2jRd48ryAAINJAAC2PkgVep41hJUaGf0PQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 431,
+            "file_name": "adsbox-tip04-interests.mp4",
+            "file_size": 3615770,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBr2sjbK4w8dAoaVHwBicM2jRd48ryAAINJAAC2PkgVep41hJUaGf0PQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 432
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 433,
+            "file_name": "adsbox-tip04-interests-thumbnail.jpg",
+            "file_size": 165549
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3615770,
+          "thumbnail": 165549
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894086147,
+            "name": "adsbox-tip04-interests-thumb.jpg",
+            "size": 165549,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip04-interests-thumb.jpg"
+          },
+          {
+            "id": 894086149,
+            "name": "adsbox-tip04-interests.mp4",
+            "size": 3615770,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip04-interests.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 35.8,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.3 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip04-interests",
+      "video_id": 894086149,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip04-interests.mp4",
+      "created_at": "2026-12-17T12:01:39+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
