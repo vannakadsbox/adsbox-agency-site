@@ -7512,6 +7512,96 @@
       "created_at": "2026-12-17T12:05:02+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip07-saved-replies",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:07:15+07:00",
+      "rendered_at": "2026-12-17T12:07:15+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49980899412",
+      "duration": 34.2,
+      "size_mb": 3.3,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 440,
+        "chat": "configured",
+        "at": "2026-12-17T12:07:15+07:00",
+        "file_id": "BAACAgUAAxkDAAIBuGsjbf7wZmVgRFhr9-qyG22WcLb5AAIVJAAC2PkgVWsnhqOHbYwIPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 440,
+            "file_name": "adsbox-tip07-saved-replies.mp4",
+            "file_size": 3341646,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBuGsjbf7wZmVgRFhr9-qyG22WcLb5AAIVJAAC2PkgVWsnhqOHbYwIPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 441
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 442,
+            "file_name": "adsbox-tip07-saved-replies-thumbnail.jpg",
+            "file_size": 167220
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3341646,
+          "thumbnail": 167220
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894106307,
+            "name": "adsbox-tip07-saved-replies-thumb.jpg",
+            "size": 167220,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip07-saved-replies-thumb.jpg"
+          },
+          {
+            "id": 894106308,
+            "name": "adsbox-tip07-saved-replies.mp4",
+            "size": 3341646,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip07-saved-replies.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 34.2,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.6 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip07-saved-replies",
+      "video_id": 894106308,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip07-saved-replies.mp4",
+      "created_at": "2026-12-17T12:07:15+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
