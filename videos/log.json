@@ -8952,6 +8952,96 @@
       "created_at": "2026-12-17T12:33:19+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip23-spending-limit",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:35:07+07:00",
+      "rendered_at": "2026-12-17T12:35:07+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49984737401",
+      "duration": 29.3,
+      "size_mb": 3.0,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 488,
+        "chat": "configured",
+        "at": "2026-12-17T12:35:07+07:00",
+        "file_id": "BAACAgUAAxkDAAIB6GsjdIcDy8jfOStOjQzjszdDsjHtAAJNJAAC2PkgVVHT81E_lfMaPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 488,
+            "file_name": "adsbox-tip23-spending-limit.mp4",
+            "file_size": 2959314,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIB6GsjdIcDy8jfOStOjQzjszdDsjHtAAJNJAAC2PkgVVHT81E_lfMaPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 489
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 490,
+            "file_name": "adsbox-tip23-spending-limit-thumbnail.jpg",
+            "file_size": 164637
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 2959314,
+          "thumbnail": 164637
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894195366,
+            "name": "adsbox-tip23-spending-limit-thumb.jpg",
+            "size": 164637,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip23-spending-limit-thumb.jpg"
+          },
+          {
+            "id": 894195364,
+            "name": "adsbox-tip23-spending-limit.mp4",
+            "size": 2959314,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip23-spending-limit.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 29.27,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.3 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip23-spending-limit",
+      "video_id": 894195364,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip23-spending-limit.mp4",
+      "created_at": "2026-12-17T12:35:07+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
