@@ -9222,6 +9222,96 @@
       "created_at": "2026-12-17T12:38:56+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip26-ad-library",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:40:57+07:00",
+      "rendered_at": "2026-12-17T12:40:57+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49985530119",
+      "duration": 35.5,
+      "size_mb": 3.5,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 497,
+        "chat": "configured",
+        "at": "2026-12-17T12:40:57+07:00",
+        "file_id": "BAACAgUAAxkDAAIB8WsjdeTbBz3m1pUHitkDd6CQEl7rAAJWJAAC2PkgVWM-ePJ7ewNkPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 497,
+            "file_name": "adsbox-tip26-ad-library.mp4",
+            "file_size": 3505017,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIB8WsjdeTbBz3m1pUHitkDd6CQEl7rAAJWJAAC2PkgVWM-ePJ7ewNkPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 498
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 499,
+            "file_name": "adsbox-tip26-ad-library-thumbnail.jpg",
+            "file_size": 145806
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3505017,
+          "thumbnail": 145806
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894215468,
+            "name": "adsbox-tip26-ad-library-thumb.jpg",
+            "size": 145806,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip26-ad-library-thumb.jpg"
+          },
+          {
+            "id": 894215467,
+            "name": "adsbox-tip26-ad-library.mp4",
+            "size": 3505017,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip26-ad-library.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 35.5,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.4 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip26-ad-library",
+      "video_id": 894215467,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip26-ad-library.mp4",
+      "created_at": "2026-12-17T12:40:57+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
