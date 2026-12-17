@@ -7872,6 +7872,96 @@
       "created_at": "2026-12-17T12:13:18+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip11-cta-button",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:14:48+07:00",
+      "rendered_at": "2026-12-17T12:14:48+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49982017517",
+      "duration": 30.1,
+      "size_mb": 2.9,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 452,
+        "chat": "configured",
+        "at": "2026-12-17T12:14:48+07:00",
+        "file_id": "BAACAgUAAxkDAAIBxGsjb8NfoBl3NKwy2kYXUpM3luuxAAIhJAAC2PkgVQugLyMgGG0MPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 452,
+            "file_name": "adsbox-tip11-cta-button.mp4",
+            "file_size": 2945405,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBxGsjb8NfoBl3NKwy2kYXUpM3luuxAAIhJAAC2PkgVQugLyMgGG0MPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 453
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 454,
+            "file_name": "adsbox-tip11-cta-button-thumbnail.jpg",
+            "file_size": 164053
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 2945405,
+          "thumbnail": 164053
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894132100,
+            "name": "adsbox-tip11-cta-button-thumb.jpg",
+            "size": 164053,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip11-cta-button-thumb.jpg"
+          },
+          {
+            "id": 894132097,
+            "name": "adsbox-tip11-cta-button.mp4",
+            "size": 2945405,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip11-cta-button.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 30.07,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.4 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip11-cta-button",
+      "video_id": 894132097,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip11-cta-button.mp4",
+      "created_at": "2026-12-17T12:14:48+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
