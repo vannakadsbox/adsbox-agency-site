@@ -6882,6 +6882,96 @@
       "created_at": "2026-12-17T11:40:05+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip03-age-gender",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T11:42:12+07:00",
+      "rendered_at": "2026-12-17T11:42:12+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49977626072",
+      "duration": 32.6,
+      "size_mb": 3.2,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 419,
+        "chat": "configured",
+        "at": "2026-12-17T11:42:12+07:00",
+        "file_id": "BAACAgUAAxkDAAIBo2sjaB8fKCT9bCPrea_aeZZt4dE3AAIBJAAC2PkgVe8c_4VEkD3qPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 419,
+            "file_name": "adsbox-tip03-age-gender.mp4",
+            "file_size": 3197847,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIBo2sjaB8fKCT9bCPrea_aeZZt4dE3AAIBJAAC2PkgVe8c_4VEkD3qPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 420
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 421,
+            "file_name": "adsbox-tip03-age-gender-thumbnail.jpg",
+            "file_size": 173184
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3197847,
+          "thumbnail": 173184
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894025818,
+            "name": "adsbox-tip03-age-gender-thumb.jpg",
+            "size": 173184,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip03-age-gender-thumb.jpg"
+          },
+          {
+            "id": 894025815,
+            "name": "adsbox-tip03-age-gender.mp4",
+            "size": 3197847,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip03-age-gender.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 32.6,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.4 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip03-age-gender",
+      "video_id": 894025815,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip03-age-gender.mp4",
+      "created_at": "2026-12-17T11:42:12+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
