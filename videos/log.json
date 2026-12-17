@@ -9312,6 +9312,96 @@
       "created_at": "2026-12-17T12:40:57+07:00",
       "telegram_status": "delivered",
       "production_status": "complete"
+    },
+    {
+      "slug": "adsbox-tip27-results-reach",
+      "status": "sent",
+      "error": "",
+      "sent_at": "2026-12-17T12:42:36+07:00",
+      "rendered_at": "2026-12-17T12:42:36+07:00",
+      "run": "https://github.com/vannakadsbox/adsbox-agency-site/actions/runs/49985770861",
+      "duration": 33.9,
+      "size_mb": 3.3,
+      "render_seconds": null,
+      "voice": "Kiri Bora",
+      "music": "chill",
+      "style": "tip template (cartoon presenter + UI cards)",
+      "visuals": null,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "subtitle_sync": "phrase",
+      "footage": [],
+      "footage_share": 0,
+      "stock_footage": "none (removed)",
+      "telegram": {
+        "ok": true,
+        "message_id": 500,
+        "chat": "configured",
+        "at": "2026-12-17T12:42:36+07:00",
+        "file_id": "BAACAgUAAxkDAAIB9Gsjdke1kjtKzW9LErPDXrjK5uXcAAJZJAAC2PkgVXapS-aDiZuCPQQ",
+        "items": [
+          {
+            "item": "video",
+            "message_id": 500,
+            "file_name": "adsbox-tip27-results-reach.mp4",
+            "file_size": 3287805,
+            "width": 1080,
+            "height": 1920,
+            "file_id": "BAACAgUAAxkDAAIB9Gsjdke1kjtKzW9LErPDXrjK5uXcAAJZJAAC2PkgVXapS-aDiZuCPQQ"
+          },
+          {
+            "item": "facebook_caption",
+            "message_id": 501
+          },
+          {
+            "item": "thumbnail",
+            "message_id": 502,
+            "file_name": "adsbox-tip27-results-reach-thumbnail.jpg",
+            "file_size": 175582
+          }
+        ],
+        "sent_count": 3,
+        "local_sizes": {
+          "video": 3287805,
+          "thumbnail": 175582
+        }
+      },
+      "speech_match": null,
+      "scene_sync": null,
+      "archive": {
+        "assets": [
+          {
+            "id": 894220181,
+            "name": "adsbox-tip27-results-reach-thumb.jpg",
+            "size": 175582,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip27-results-reach-thumb.jpg"
+          },
+          {
+            "id": 894220187,
+            "name": "adsbox-tip27-results-reach.mp4",
+            "size": 3287805,
+            "url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip27-results-reach.mp4"
+          }
+        ],
+        "release_id": 430382508
+      },
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "duration": 33.9,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "loudness": "-14.4 LUFS",
+        "decode_errors": false,
+        "visual_mix": {}
+      },
+      "article_id": "adsbox-tip27-results-reach",
+      "video_id": 894220187,
+      "video_url": "https://github.com/vannakadsbox/adsbox-agency-site/releases/download/untagged-fe330001088aa0810c49/adsbox-tip27-results-reach.mp4",
+      "created_at": "2026-12-17T12:42:36+07:00",
+      "telegram_status": "delivered",
+      "production_status": "complete"
     }
   ]
 }
