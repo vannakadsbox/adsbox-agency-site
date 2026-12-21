@@ -18,24 +18,24 @@ window.ACCOUNTS = {
    {
     "name": "SRdrama",
     "url": "https://www.facebook.com/profile.php?id=61596797206463",
-    "followers": 37,
+    "followers": 41,
     "picture": "assets/accounts/fb-61596797206463.webp",
     "cover": "assets/accounts/fb-61596797206463-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "RX AIDrama2",
     "url": "https://www.facebook.com/profile.php?id=61596721607174",
-    "followers": 201,
+    "followers": 1117,
     "picture": "assets/accounts/fb-61596721607174.webp",
     "cover": "assets/accounts/fb-61596721607174-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "RSR",
@@ -51,24 +51,24 @@ window.ACCOUNTS = {
    {
     "name": "ផ្លូវ បំបែក",
     "url": "https://www.facebook.com/profile.php?id=61591179766159",
-    "followers": 39,
+    "followers": 40,
     "picture": "assets/accounts/fb-61591179766159.webp",
     "cover": "assets/accounts/fb-61591179766159-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Chhing Chhing Styles",
     "url": "https://www.facebook.com/profile.php?id=61591111131287",
-    "followers": 11959,
+    "followers": 11958,
     "picture": "assets/accounts/fb-61591111131287.webp",
     "cover": "assets/accounts/fb-61591111131287-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Culinary arts",
@@ -79,18 +79,18 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Drama1",
     "url": "https://www.facebook.com/profile.php?id=61590867871523",
-    "followers": 20692,
+    "followers": 20770,
     "picture": "assets/accounts/fb-61590867871523.webp",
     "cover": "assets/accounts/fb-61590867871523-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Heng Kanha",
@@ -101,18 +101,18 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Soie Pajamas II",
     "url": "https://www.facebook.com/profile.php?id=61593925754183",
-    "followers": 14244,
+    "followers": 14177,
     "picture": "assets/accounts/fb-61593925754183.webp",
     "cover": "assets/accounts/fb-61593925754183-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "RX Aidrama",
@@ -134,7 +134,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Pich Soriya",
@@ -145,7 +145,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "DemoDrama",
@@ -156,7 +156,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "ទូរទស្សAiសម្រាយរឿង",
@@ -167,7 +167,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Daypost",
@@ -178,7 +178,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Gym Girls",
@@ -189,7 +189,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "ស្នេហ៍ ឬស្យា",
@@ -200,7 +200,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "NG Collection",
@@ -211,7 +211,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Merl24",
@@ -222,7 +222,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "VK Drama",
@@ -233,7 +233,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "សម្រាយកុនAi",
@@ -244,18 +244,18 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "TV4U",
     "url": "https://www.facebook.com/profile.php?id=61593733833462",
-    "followers": 207,
+    "followers": 208,
     "picture": "assets/accounts/fb-61593733833462.webp",
     "cover": "assets/accounts/fb-61593733833462-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "HeDrama",
@@ -266,7 +266,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "TVAi",
@@ -277,7 +277,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "The Mart Premium Groups",
@@ -288,29 +288,18 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
-   },
-   {
-    "name": "Chhing Chhing Styles",
-    "url": "https://www.facebook.com/profile.php?id=61594175510621",
-    "followers": 11865,
-    "picture": "assets/accounts/fb-61594175510621.webp",
-    "cover": "assets/accounts/fb-61594175510621-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "ជាងសម្រាយAi",
     "url": "https://www.facebook.com/profile.php?id=61593963014244",
-    "followers": 1877,
+    "followers": 1878,
     "picture": "assets/accounts/fb-61593963014244.webp",
     "cover": "assets/accounts/fb-61593963014244-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Kanya-Vanna",
@@ -321,7 +310,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "5Drama",
@@ -332,7 +321,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "13Drama",
@@ -343,7 +332,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "6M",
@@ -354,7 +343,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "39Drama",
@@ -365,7 +354,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "46Drama",
@@ -376,7 +365,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "44Drama",
@@ -387,7 +376,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "40Drama",
@@ -398,7 +387,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "41Drama",
@@ -409,7 +398,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "45Drama",
@@ -420,7 +409,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "កុនសម្រាយAi",
@@ -431,7 +420,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "MovieAi",
@@ -442,7 +431,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "2Drama",
@@ -453,7 +442,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "OneDrama",
@@ -464,7 +453,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "36Drama",
@@ -475,7 +464,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "37Drama",
@@ -486,29 +475,29 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "32Drama",
     "url": "https://www.facebook.com/profile.php?id=61595062684572",
-    "followers": 4437,
+    "followers": 5389,
     "picture": "assets/accounts/fb-61595062684572.webp",
     "cover": "assets/accounts/fb-61595062684572-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "38Drama",
     "url": "https://www.facebook.com/profile.php?id=61595037455702",
-    "followers": 744,
+    "followers": 752,
     "picture": "assets/accounts/fb-61595037455702.webp",
     "cover": "assets/accounts/fb-61595037455702-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "33Drama",
@@ -519,7 +508,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "35Drama",
@@ -530,7 +519,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "34Drama",
@@ -541,7 +530,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "មើលរឿងអេអាយ",
@@ -552,29 +541,29 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "SH Fashion Store ll",
     "url": "https://www.facebook.com/profile.php?id=61594941422974",
-    "followers": 10528,
+    "followers": 10457,
     "picture": "assets/accounts/fb-61594941422974.webp",
     "cover": "assets/accounts/fb-61594941422974-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "បង្កើរសម្រាប់ផុសរឿងAi",
     "url": "https://www.facebook.com/profile.php?id=61595952541658",
-    "followers": 6516,
+    "followers": 6444,
     "picture": "assets/accounts/fb-61595952541658.webp",
     "cover": "assets/accounts/fb-61595952541658-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Ai Storyy",
@@ -585,7 +574,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "18Drama",
@@ -596,7 +585,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "16Drama",
@@ -607,7 +596,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "31Drama",
@@ -618,7 +607,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "20Drama",
@@ -629,7 +618,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "19Drama",
@@ -640,7 +629,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "8Drama",
@@ -651,7 +640,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "3Drama",
@@ -662,7 +651,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "អ្នកមើលកុនAi",
@@ -673,7 +662,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "អេអាយដ្រាម៉ា",
@@ -684,7 +673,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "មើលកុនAi",
@@ -695,7 +684,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "PostAi",
@@ -706,7 +695,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "មើលរឿងបកប្រែAi",
@@ -717,18 +706,18 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Nito H Lim-ហ៊ា នីតូTopFan",
     "url": "https://www.facebook.com/profile.php?id=61592119824989",
-    "followers": 10451,
+    "followers": 10392,
     "picture": "assets/accounts/fb-61592119824989.webp",
     "cover": "assets/opt/adsbox-cover-e5c98d-1565780390.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "យ៉ន តឹម",
@@ -739,7 +728,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "សាន សុភ័ក្រ",
@@ -750,7 +739,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Gen Z",
@@ -761,29 +750,29 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Monkey koko | Phnom Penh",
     "url": "https://www.facebook.com/profile.php?id=61554724723948",
-    "followers": 753,
+    "followers": 784,
     "picture": "assets/accounts/fb-61554724723948.webp",
     "cover": "assets/accounts/fb-61554724723948-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "BK Gaming",
     "url": "https://www.facebook.com/profile.php?id=61567313732962",
-    "followers": 23622,
+    "followers": 23620,
     "picture": "assets/accounts/fb-61567313732962.webp",
     "cover": "assets/accounts/fb-61567313732962-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "រីករាយ សារ៉ាយ",
@@ -794,7 +783,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Merlrg",
@@ -805,7 +794,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Content 4U",
@@ -816,62 +805,62 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Merl24tv",
     "url": "https://www.facebook.com/profile.php?id=61593232809376",
-    "followers": 10783,
+    "followers": 10712,
     "picture": "assets/accounts/fb-61593232809376.webp",
     "cover": "assets/accounts/fb-61593232809376-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "MerlAiសម្រាយរឿង",
     "url": "https://www.facebook.com/profile.php?id=61592987963011",
-    "followers": 10624,
+    "followers": 10553,
     "picture": "assets/accounts/fb-61592987963011.webp",
     "cover": "assets/accounts/fb-61592987963011-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Monmin Clothes ll",
     "url": "https://www.facebook.com/profile.php?id=61593923187874",
-    "followers": 10923,
+    "followers": 10855,
     "picture": "assets/accounts/fb-61593923187874.webp",
     "cover": "assets/accounts/fb-61593923187874-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Vannak",
     "url": "https://www.facebook.com/profile.php?id=61579234210895",
-    "followers": 7109,
+    "followers": 7040,
     "picture": "assets/accounts/fb-61579234210895.webp",
     "cover": "assets/accounts/fb-61579234210895-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Content For You",
     "url": "https://www.facebook.com/profile.php?id=61566430374342",
-    "followers": 14403,
+    "followers": 14476,
     "picture": "assets/accounts/fb-61566430374342.webp",
     "cover": "assets/accounts/fb-61566430374342-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "11Drama",
@@ -882,7 +871,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "TomeAi",
@@ -893,7 +882,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "គាំទ្រសម្រាយរឿង",
@@ -904,7 +893,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "10Drama",
@@ -915,7 +904,7 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "Content Happy",
@@ -926,18 +915,18 @@ window.ACCOUNTS = {
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "7Drama",
     "url": "https://www.facebook.com/profile.php?id=61595298921727",
-    "followers": 7733,
+    "followers": 7678,
     "picture": "assets/accounts/fb-61595298921727.webp",
     "cover": "assets/accounts/fb-61595298921727-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    }
   ]
  },
@@ -965,7 +954,7 @@ window.ACCOUNTS = {
     "type": "",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "sotheakanha08",
@@ -976,7 +965,7 @@ window.ACCOUNTS = {
     "type": "",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    }
   ]
  }
