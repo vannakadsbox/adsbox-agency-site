@@ -10,7 +10,7 @@ window.CLIENTS = [
  {
   "name": "World of Shopping",
   "url": "https://web.facebook.com/worldofshopping168",
-  "followers": 6278,
+  "followers": 6277,
   "picture": "assets/accounts/fb-worldofshopping168.webp",
   "category": "ហាងលក់អនឡាញ"
  },
@@ -52,7 +52,7 @@ window.CLIENTS = [
  {
   "name": "Borey ChhayLy | Phnom Penh",
   "url": "https://web.facebook.com/BoreyChhayly168",
-  "followers": 48391,
+  "followers": 48389,
   "picture": "assets/accounts/fb-boreychhayly168.webp",
   "category": ""
  }

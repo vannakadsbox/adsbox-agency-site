@@ -7,13 +7,13 @@ window.ACCOUNTS = {
    {
     "name": "RS1",
     "url": "https://www.facebook.com/rs1.443184",
-    "followers": 4056,
+    "followers": 4313,
     "picture": "assets/accounts/fb-rs1.443184.webp",
     "cover": "assets/accounts/fb-rs1.443184-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "SRdrama",
@@ -40,13 +40,13 @@ window.ACCOUNTS = {
    {
     "name": "RSR",
     "url": "https://www.facebook.com/rsr.769221",
-    "followers": 2469,
+    "followers": 2472,
     "picture": "assets/accounts/fb-rsr.769221.webp",
     "cover": "assets/accounts/fb-rsr.769221-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "ផ្លូវ បំបែក",
@@ -117,13 +117,13 @@ window.ACCOUNTS = {
    {
     "name": "RX Aidrama",
     "url": "https://www.facebook.com/rx.aidrama",
-    "followers": 10736,
+    "followers": 10731,
     "picture": "assets/accounts/fb-rx.aidrama.webp",
     "cover": "assets/accounts/fb-rx.aidrama-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
    },
    {
     "name": "AiAidramam",
@@ -538,17 +538,6 @@ window.ACCOUNTS = {
     "followers": 144,
     "picture": "assets/accounts/fb-61593764142607.webp",
     "cover": "assets/accounts/fb-61593764142607-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-21"
-   },
-   {
-    "name": "SH Fashion Store ll",
-    "url": "https://www.facebook.com/profile.php?id=61594941422974",
-    "followers": 10457,
-    "picture": "assets/accounts/fb-61594941422974.webp",
-    "cover": "assets/accounts/fb-61594941422974-cover.webp",
     "type": "ផេកខ្មែរ",
     "sold": false,
     "discount": 0,
