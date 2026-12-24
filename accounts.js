@@ -126,17 +126,6 @@ window.ACCOUNTS = {
     "updated": "2026-12-24"
    },
    {
-    "name": "ភក្រ្តាសោភាលក់គ្រឿងធាតុទឹកvip",
-    "url": "https://www.facebook.com/profile.php?id=61579179523500",
-    "followers": 2412,
-    "picture": "assets/accounts/fb-61579179523500.webp",
-    "cover": "assets/accounts/fb-61579179523500-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-24"
-   },
-   {
     "name": "DemoDrama",
     "url": "https://www.facebook.com/profile.php?id=61597058082798",
     "followers": 7,
