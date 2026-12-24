@@ -5,17 +5,6 @@ window.ACCOUNTS = {
   "price_per_1k": 0.0,
   "items": [
    {
-    "name": "ទឹកថ្នាំដេញមូស",
-    "url": "https://www.facebook.com/rs1.443184",
-    "followers": 5313,
-    "picture": "assets/accounts/fb-rs1.443184.webp",
-    "cover": "assets/accounts/fb-rs1.443184-cover.webp",
-    "type": "ផេកខ្មែរ",
-    "sold": false,
-    "discount": 0,
-    "updated": "2026-12-24"
-   },
-   {
     "name": "SRdrama",
     "url": "https://www.facebook.com/profile.php?id=61596797206463",
     "followers": 57,
